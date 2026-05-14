@@ -1,0 +1,7 @@
+Site do servidor:
+
+http://127.0.0.1:8000/docs
+
+Executar main.py:
+
+python -m uvicorn main:app --reload

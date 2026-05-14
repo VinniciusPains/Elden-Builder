@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Elden Builder | Master Build System</title>
+    <style>
+        :root { --gold: #c4b454; --bg: #0d0d0d; --card: #1a1a1a; --border: #333; --danger: #8b0000; }
+        body { background: var(--bg); color: #e0e0e0; font-family: 'Georgia', serif; margin: 0; padding: 20px; }
+        .container { display: grid; grid-template-columns: 420px 1fr; gap: 30px; max-width: 1500px; margin: auto; }
+        .panel { background: var(--card); padding: 20px; border-radius: 8px; border: 1px solid var(--border); height: 95vh; overflow-y: auto; position: sticky; top: 10px; }
+        h3 { color: var(--gold); border-bottom: 1px solid var(--border); padding-bottom: 5px; margin-top: 15px; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; }
+        input, textarea { width: 100%; padding: 8px; background: #000; border: 1px solid var(--border); color: white; border-radius: 4px; box-sizing: border-box; margin-bottom: 6px; font-size: 0.9em; }
+        .atrib-row { display: flex; justify-content: space-between; align-items: center; background: #222; padding: 4px 10px; margin-bottom: 2px; border-radius: 4px; font-size: 0.8em; }
+        .btn-atrib { background: var(--gold); border: none; width: 22px; height: 22px; cursor: pointer; font-weight: bold; }
+        .btn-save { width: 100%; padding: 15px; background: var(--gold); border: none; color: black; font-weight: bold; cursor: pointer; margin-top: 15px; }
+        .build-card { background: var(--card); border: 1px solid var(--border); padding: 15px; border-radius: 8px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+        #modal-view { display: none; position: fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.95); justify-content:center; align-items:center; z-index:1000; }
+        .modal-content { background: var(--card); border: 1px solid var(--gold); padding: 30px; width: 800px; border-radius: 10px; max-height: 90vh; overflow-y: auto; }
+        .view-section { background: rgba(255,255,255,0.03); padding: 15px; border-radius: 6px; margin-bottom: 10px; border-left: 3px solid var(--gold); }
+        .tag { display: inline-block; background: #333; padding: 4px 8px; border-radius: 4px; margin: 2px; font-size: 0.8em; border: 1px solid var(--gold); }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <aside class="panel">
+        <h2 id="form-title" style="color:var(--gold); margin:0; text-align:center;">FORJAR BUILD</h2>
+        
+        <h3>Título e Descrição</h3>
+        <input type="text" id="titulo" placeholder="Nome da Build">
+        <textarea id="descricao" placeholder="Explique a estratégia..."></textarea>
+        
+        <h3>Atributos</h3>
+        <div id="atrib-inputs"></div>
+        
+        <h3>Combate (Mãos)</h3>
+        <div class="grid-2">
+            <div>
+                <label style="font-size: 0.7em;">MÃO DIREITA</label>
+                <input type="text" id="mao_dir" placeholder="Arma">
+                <input type="text" id="cinza_dir" placeholder="Cinza">
+            </div>
+            <div>
+                <label style="font-size: 0.7em;">MÃO ESQUERDA</label>
+                <input type="text" id="mao_esq" placeholder="Arma">
+                <input type="text" id="cinza_esq" placeholder="Cinza">
+            </div>
+        </div>
+        
+        <h3>Armadura</h3>
+        <div class="grid-2">
+            <input type="text" id="cabeca" placeholder="Cabeça">
+            <input type="text" id="peito" placeholder="Peito">
+            <input type="text" id="maos" placeholder="Mãos">
+            <input type="text" id="pernas" placeholder="Pernas">
+        </div>
+
+        <h3>Outros</h3>
+        <input type="text" id="talismas" placeholder="Talismãs (vírgula)">
+        <input type="text" id="elixir" placeholder="Cristal 1, Cristal 2">
+        <input type="text" id="feiticos" placeholder="Magias / Encantamentos">
+
+        <button class="btn-save" onclick="salvarBuild()">GRAVAR NA TÁBUA</button>
+        <button id="btn-cancelar" style="display:none; width:100%; border:1px solid gray; background:none; color:gray; margin-top:5px; cursor:pointer;" onclick="resetarForm()">CANCELAR</button>
+    </aside>
+
+    <main id="lista-builds"></main>
+</div>
+
+<div id="modal-view" onclick="fecharModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <h1 id="view-titulo" style="color:var(--gold); border-bottom: 1px solid var(--gold); padding-bottom: 10px;"></h1>
+        
+        <div class="grid-2">
+            <div class="view-section">
+                <h4>📊 ATRIBUTOS</h4>
+                <div id="view-stats"></div>
+            </div>
+            <div class="view-section">
+                <h4>🛡️ ARMADURA</h4>
+                <div id="view-armadura"></div>
+            </div>
+        </div>
+
+        <div class="view-section">
+            <h4>⚔️ ARMAMENTO</h4>
+            <div class="grid-2" id="view-armas"></div>
+        </div>
+
+        <div class="view-section">
+            <h4>✨ MAGIAS & TALISMÃS</h4>
+            <div id="view-extra"></div>
+        </div>
+
+        <button class="btn-save" onclick="fecharModal()">VOLTAR</button>
+    </div>
+</div>
+
+<script>
+    let atributos = { Vigor: 10, Mente: 10, Tenacidade: 10, Forca: 10, Destreza: 10, Inteligencia: 10, Fe: 10, Arcano: 10 };
+    let editandoID = null;
+
+    function renderAtribs() {
+        document.getElementById('atrib-inputs').innerHTML = Object.keys(atributos).map(k => `
+            <div class="atrib-row"><span>${k}</span><div>
+                <button class="btn-atrib" onclick="mudar('${k}', -1)">-</button>
+                <span style="width:25px; display:inline-block; text-align:center">${atributos[k]}</span>
+                <button class="btn-atrib" onclick="mudar('${k}', 1)">+</button>
+            </div></div>
+        `).join('');
+    }
+
+    function mudar(k, d) { if(atributos[k]+d >= 1 && atributos[k]+d <= 99) { atributos[k]+=d; renderAtribs(); } }
+
+    async function carregarBuilds() {
+        const res = await fetch('/builds/');
+        const builds = await res.json();
+        document.getElementById('lista-builds').innerHTML = builds.map(b => `
+            <div class="build-card">
+                <div><h2 style="color:var(--gold); margin:0; cursor:pointer;" onclick='abrirBuild(${JSON.stringify(b)})'>${b.titulo}</h2><small>${b.descricao.substring(0,60)}...</small></div>
+                <div style="display:flex; gap:10px;">
+                    <button class="btn-atrib" style="width:auto; padding:5px 15px;" onclick='abrirBuild(${JSON.stringify(b)})'>VER</button>
+                    <button class="btn-atrib" style="width:auto; padding:5px 15px; background:white;" onclick='prepararEdicao(${JSON.stringify(b)})'>EDITAR</button>
+                </div>
+            </div>
+        `).join('');
+    }
+
+    function abrirBuild(b) {
+        document.getElementById('view-titulo').innerText = b.titulo;
+        document.getElementById('view-stats').innerHTML = Object.entries(b.atributos).map(([k,v]) => `<div class="atrib-row"><span>${k}</span><b>${v}</b></div>`).join('');
+        
+        document.getElementById('view-armadura').innerHTML = `
+            <p><b>Cabeça:</b> ${b.armadura.cabeca}</p><p><b>Peito:</b> ${b.armadura.peito}</p>
+            <p><b>Mãos:</b> ${b.armadura.maos}</p><p><b>Pernas:</b> ${b.armadura.pernas}</p>
+        `;
+
+        document.getElementById('view-armas').innerHTML = `
+            <div><b>DIREITA:</b><br>${b.armas.mao_direita}<br><small style="color:var(--gold)">Ash: ${b.armas.cinza_direita}</small></div>
+            <div><b>ESQUERDA:</b><br>${b.armas.mao_esquerda}<br><small style="color:var(--gold)">Ash: ${b.armas.cinza_esquerda}</small></div>
+        `;
+
+        const tags = (l) => l.map(i => `<span class="tag">${i}</span>`).join('');
+        document.getElementById('view-extra').innerHTML = `
+            <b>Talismãs:</b> ${tags(b.talismas)}<br><br>
+            <b>Magias:</b> ${tags(b.feiticos)}<br><br>
+            <b>Elixir:</b> <span class="tag">${b.elixir.cristal_1}</span> + <span class="tag">${b.elixir.cristal_2}</span>
+        `;
+        
+        document.getElementById('modal-view').style.display = 'flex';
+    }
+
+    function fecharModal() { document.getElementById('modal-view').style.display = 'none'; }
+
+    async function salvarBuild() {
+        const payload = {
+            titulo: document.getElementById('titulo').value || "Build Sem Nome", autor: "Manchado",
+            descricao: document.getElementById('descricao').value,
+            atributos: { nivel: 0, vigor: atributos.Vigor, mente: atributos.Mente, tenacidade: atributos.Tenacidade, forca: atributos.Forca, destreza: atributos.Destreza, inteligencia: atributos.Inteligencia, fe: atributos.Fe, arcano: atributos.Arcano },
+            armas: { 
+                mao_direita: document.getElementById('mao_dir').value, cinza_direita: document.getElementById('cinza_dir').value,
+                mao_esquerda: document.getElementById('mao_esq').value, cinza_esquerda: document.getElementById('cinza_esq').value 
+            },
+            armadura: { cabeca: document.getElementById('cabeca').value, peito: document.getElementById('peito').value, maos: document.getElementById('maos').value, pernas: document.getElementById('pernas').value },
+            talismas: document.getElementById('talismas').value.split(','),
+            elixir: { cristal_1: document.getElementById('elixir').value.split(',')[0] || "Vazio", cristal_2: document.getElementById('elixir').value.split(',')[1] || "Vazio" },
+            feiticos: document.getElementById('feiticos').value.split(',')
+        };
+        const url = editandoID ? `/builds/${editandoID}` : '/builds/';
+        await fetch(url, { method: editandoID ? 'PUT' : 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload) });
+        resetarForm(); carregarBuilds();
+    }
+
+    function prepararEdicao(b) {
+        editandoID = b.id;
+        document.getElementById('form-title').innerText = "EDITANDO";
+        document.getElementById('titulo').value = b.titulo;
+        document.getElementById('mao_dir').value = b.armas.mao_direita;
+        document.getElementById('cinza_dir').value = b.armas.cinza_direita;
+        document.getElementById('mao_esq').value = b.armas.mao_esquerda;
+        document.getElementById('cinza_esq').value = b.armas.cinza_esquerda;
+        document.getElementById('cabeca').value = b.armadura.cabeca;
+        document.getElementById('peito').value = b.armadura.peito;
+        document.getElementById('maos').value = b.armadura.maos;
+        document.getElementById('pernas').value = b.armadura.pernas;
+        atributos = { Vigor: b.atributos.vigor, Mente: b.atributos.mente, Tenacidade: b.atributos.tenacidade, Forca: b.atributos.forca, Destreza: b.atributos.destreza, Inteligencia: b.atributos.inteligencia, Fe: b.atributos.fe, Arcano: b.atributos.arcano };
+        document.getElementById('btn-cancelar').style.display = 'block';
+        renderAtribs();
+    }
+
+    function resetarForm() { editandoID = null; document.getElementById('form-title').innerText = "FORJAR BUILD"; document.querySelectorAll('input, textarea').forEach(i => i.value = ''); renderAtribs(); }
+
+    renderAtribs(); carregarBuilds();
+</script>
+</body>
+</html>
