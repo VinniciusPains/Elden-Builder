@@ -1,0 +1,610 @@
+{
+  "Armaduras Leves": [
+    {
+      "conjunto": "Conjunto do Vagante",
+      "pecas": {
+        "cabeha": "Capuz do Vagante",
+        "peitoral": "Armadura do Vagante",
+        "luvas": "Manoplas do Vagante",
+        "pernas": "Grevas do Vagante"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Guerreiro",
+      "pecas": {
+        "cabeha": "Máscara do Guerreiro",
+        "peitoral": "Armadura do Guerreiro",
+        "luvas": "Braçadeiras do Guerreiro",
+        "pernas": "Grevas do Guerreiro"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Bandido",
+      "pecas": {
+        "cabeha": "Máscara do Bandido",
+        "peitoral": "Armadura do Bandido",
+        "luvas": "Manoplas do Bandido",
+        "pernas": "Botas do Bandido"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Astrólogo",
+      "pecas": {
+        "cabeha": "Capuz do Astrólogo",
+        "peitoral": "Vestes do Astrólogo",
+        "luvas": "Luvas do Astrólogo",
+        "pernas": "Calças do Astrólogo"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Profeta",
+      "pecas": {
+        "cabeha": "Venda do Profeta",
+        "peitoral": "Vestes do Profeta",
+        "luvas": "Luvas do Profeta",
+        "pernas": "Calças do Profeta"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Samurai",
+      "pecas": {
+        "cabeha": "Elmo de Junco",
+        "peitoral": "Armadura de Junco",
+        "luvas": "Luvas de Junco",
+        "pernas": "Grevas de Junco"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Prisioneiro",
+      "pecas": {
+        "cabeha": "Máscara do Prisioneiro",
+        "peitoral": "Roupas do Prisioneiro",
+        "luvas": "Luvas do Prisioneiro",
+        "pernas": "Calças do Prisioneiro"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Confessor",
+      "pecas": {
+        "cabeha": "Capuz do Confessor",
+        "peitoral": "Armadura do Confessor",
+        "luvas": "Luvas do Confessor",
+        "pernas": "Botas do Confessor"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Miserável",
+      "pecas": {
+        "cabeha": null,
+        "peitoral": "Pano do Miserável",
+        "luvas": null,
+        "pernas": "Tanga do Miserável"
+      }
+    },
+    {
+      "conjunto": "Conjunto da Donzela Viajante",
+      "pecas": {
+        "cabeha": "Capuz da Donzela Viajante",
+        "peitoral": "Vestido da Donzela Viajante",
+        "luvas": "Luvas da Donzela Viajante",
+        "pernas": "Botas da Donzela Viajante"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Patches",
+      "pecas": {
+        "cabeha": null,
+        "peitoral": "Traje de Couro",
+        "luvas": "Luvas de Couro",
+        "pernas": "Botas de Couro"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Feiticeiro Lazuli",
+      "pecas": {
+        "cabeha": "Capuz Lazuli",
+        "peitoral": "Robe Lazuli",
+        "luvas": "Braçadeiras Lazuli",
+        "pernas": "Calças Lazuli"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Alberich",
+      "pecas": {
+        "cabeha": "Chapéu Pontudo de Alberich",
+        "peitoral": "Robe de Alberich",
+        "luvas": "Braçadeiras de Alberich",
+        "pernas": "Calças de Alberich"
+      }
+    },
+    {
+      "conjunto": "Conjunto da Bruxa da Neve",
+      "pecas": {
+        "cabeha": "Chapéu da Bruxa da Neve",
+        "peitoral": "Robe da Bruxa da Neve",
+        "luvas": "Luvas da Bruxa da Neve",
+        "pernas": "Saia da Bruxa da Neve"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Spellblade",
+      "pecas": {
+        "cabeha": "Chapéu Pontudo de Spellblade",
+        "peitoral": "Traje de Spellblade",
+        "luvas": "Luvas de Spellblade",
+        "pernas": "Calças de Spellblade"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Preceptor",
+      "pecas": {
+        "cabeha": "Grande Chapéu de Preceptor",
+        "peitoral": "Robe de Preceptor",
+        "luvas": "Luvas de Preceptor",
+        "pernas": "Calças de Preceptor"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Sábio",
+      "pecas": {
+        "cabeha": "Capuz do Sábio",
+        "peitoral": "Robe do Sábio",
+        "luvas": "Luvas do Sábio",
+        "pernas": "Calças do Sábio"
+      }
+    }
+  ],
+  "Armaduras Médias": [
+    {
+      "conjunto": "Conjunto do Cavaleiro",
+      "pecas": {
+        "cabeha": "Elmo do Cavaleiro",
+        "peitoral": "Armadura do Cavaleiro",
+        "luvas": "Manoplas do Cavaleiro",
+        "pernas": "Grevas do Cavaleiro"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Cavaleiro Banido",
+      "pecas": {
+        "cabeha": "Elmo do Cavaleiro Banido",
+        "peitoral": "Armadura do Cavaleiro Banido",
+        "luvas": "Manoplas do Cavaleiro Banido",
+        "pernas": "Grevas do Cavaleiro Banido"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Cavaleiro Cariano",
+      "pecas": {
+        "cabeha": "Elmo do Cavaleiro Cariano",
+        "peitoral": "Armadura do Cavaleiro Cariano",
+        "luvas": "Manoplas do Cavaleiro Cariano",
+        "pernas": "Grevas do Cavaleiro Cariano"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Cavaleiro Cuco",
+      "pecas": {
+        "cabeha": "Elmo do Cavaleiro Cuco",
+        "peitoral": "Armadura do Cavaleiro Cuco",
+        "luvas": "Manoplas do Cavaleiro Cuco",
+        "pernas": "Grevas do Cavaleiro Cuco"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Cavaleiro Gelmir",
+      "pecas": {
+        "cabeha": "Elmo do Cavaleiro Gelmir",
+        "peitoral": "Armadura do Cavaleiro Gelmir",
+        "luvas": "Manoplas do Cavaleiro Gelmir",
+        "pernas": "Grevas do Cavaleiro Gelmir"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Cavaleiro da Árvore",
+      "pecas": {
+        "cabeha": "Elmo do Cavaleiro da Árvore",
+        "peitoral": "Armadura do Cavaleiro da Árvore",
+        "luvas": "Manoplas do Cavaleiro da Árvore",
+        "pernas": "Grevas do Cavaleiro da Árvore"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Cavaleiro do Mausoléu",
+      "pecas": {
+        "cabeha": "Elmo do Cavaleiro do Mausoléu",
+        "peitoral": "Armadura do Cavaleiro do Mausoléu",
+        "luvas": "Manoplas do Cavaleiro do Mausoléu",
+        "pernas": "Grevas do Cavaleiro do Mausoléu"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Cavaleiro do Dragão",
+      "pecas": {
+        "cabeha": "Elmo do Cavaleiro do Dragão",
+        "peitoral": "Armadura do Cavaleiro do Dragão",
+        "luvas": "Manoplas do Cavaleiro do Dragão",
+        "pernas": "Grevas do Cavaleiro do Dragão"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Exilado",
+      "pecas": {
+        "cabeha": "Capuz do Exilado",
+        "peitoral": "Armadura do Exilado",
+        "luvas": "Luvas do Exilado",
+        "pernas": "Grevas do Exilado"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Duelista",
+      "pecas": {
+        "cabeha": "Elmo do Duelista",
+        "peitoral": "Manto do Duelista",
+        "luvas": "Luvas do Duelista",
+        "pernas": "Grevas do Duelista"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Hoslow",
+      "pecas": {
+        "cabeha": "Elmo de Hoslow",
+        "peitoral": "Armadura de Hoslow",
+        "luvas": "Manoplas de Hoslow",
+        "pernas": "Grevas de Hoslow"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Lionel",
+      "pecas": {
+        "cabeha": "Elmo de Lionel",
+        "peitoral": "Armadura de Lionel",
+        "luvas": "Manoplas de Lionel",
+        "pernas": "Grevas de Lionel"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Veterano",
+      "pecas": {
+        "cabeha": "Elmo do Veterano",
+        "peitoral": "Armadura do Veterano",
+        "luvas": "Manoplas do Veterano",
+        "pernas": "Grevas do Veterano"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Blaidd",
+      "pecas": {
+        "cabeha": "Máscara do Lobo Negro",
+        "peitoral": "Armadura de Blaidd",
+        "luvas": "Manoplas de Blaidd",
+        "pernas": "Grevas de Blaidd"
+      }
+    }
+  ],
+  "Armaduras Pesadas": [
+    {
+      "conjunto": "Conjunto do Touro-Cabra",
+      "pecas": {
+        "cabeha": "Elmo do Touro-Cabra",
+        "peitoral": "Armadura do Touro-Cabra",
+        "luvas": "Manoplas do Touro-Cabra",
+        "pernas": "Grevas do Touro-Cabra"
+      }
+    },
+    {
+      "conjunto": "Conjunto do General Radahn",
+      "pecas": {
+        "cabeha": "Elmo de Radahn",
+        "peitoral": "Armadura de Radahn",
+        "luvas": "Manoplas de Radahn",
+        "pernas": "Grevas de Radahn"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Machado do Crisol",
+      "pecas": {
+        "cabeha": "Elmo do Machado do Crisol",
+        "peitoral": "Armadura do Machado do Crisol",
+        "luvas": "Manoplas do Machado do Crisol",
+        "pernas": "Grevas do Machado do Crisol"
+      }
+    },
+    {
+      "conjunto": "Conjunto da Árvore do Crisol",
+      "pecas": {
+        "cabeha": "Elmo da Árvore do Crisol",
+        "peitoral": "Armadura da Árvore do Crisol",
+        "luvas": "Manoplas da Árvore do Crisol",
+        "pernas": "Grevas da Árvore do Crisol"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Maliketh",
+      "pecas": {
+        "cabeha": "Elmo de Maliketh",
+        "peitoral": "Armadura de Maliketh",
+        "luvas": "Manoplas de Maliketh",
+        "pernas": "Grevas de Maliketh"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Presságio",
+      "pecas": {
+        "cabeha": "Máscara do Presságio",
+        "peitoral": "Manto do Presságio",
+        "luvas": "Luvas do Presságio",
+        "pernas": "Calças do Presságio"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Prelado Flamejante",
+      "pecas": {
+        "cabeha": "Elmo do Prelado Flamejante",
+        "peitoral": "Armadura do Prelado Flamejante",
+        "luvas": "Manoplas do Prelado Flamejante",
+        "pernas": "Grevas do Prelado Flamejante"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Sentinela da Árvore",
+      "pecas": {
+        "cabeha": "Elmo do Sentinela da Árvore",
+        "peitoral": "Armadura do Sentinela da Árvore",
+        "luvas": "Manoplas do Sentinela da Árvore",
+        "pernas": "Grevas do Sentinela da Árvore"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Campeão Feral",
+      "pecas": {
+        "cabeha": "Presas do Campeão",
+        "peitoral": "Armadura do Campeão Feral",
+        "luvas": "Braçadeiras do Campeão",
+        "pernas": "Grevas do Campeão"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Dragão Antigo",
+      "pecas": {
+        "cabeha": "Elmo do Dragão Antigo",
+        "peitoral": "Armadura do Dragão Antigo",
+        "luvas": "Manoplas do Dragão Antigo",
+        "pernas": "Grevas do Dragão Antigo"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Tragoth dos Grandes Chifres",
+      "pecas": {
+        "cabeha": "Elmo de Tragoth dos Grandes Chifres",
+        "peitoral": "Armadura de Tragoth dos Grandes Chifres",
+        "luvas": "Manoplas de Tragoth dos Grandes Chifres",
+        "pernas": "Grevas de Tragoth dos Grandes Chifres"
+      }
+    }
+  ],
+  "Armaduras de Magos e Feiticeiros": [
+    {
+      "conjunto": "Conjunto de Azur",
+      "pecas": {
+        "cabeha": "Coroa de Pedrilhante de Azur",
+        "peitoral": "Robe de Azur",
+        "luvas": "Braçadeiras de Azur",
+        "pernas": "Calças de Azur"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Lusat",
+      "pecas": {
+        "cabeha": "Coroa de Pedrilhante de Lusat",
+        "peitoral": "Robe de Lusat",
+        "luvas": "Braçadeiras de Lusat",
+        "pernas": "Calças de Lusat"
+      }
+    },
+    {
+      "conjunto": "Conjunto Karolos",
+      "pecas": {
+        "cabeha": "Coroa de Pedrilhante Karolos",
+        "peitoral": "Robe Karolos",
+        "luvas": "Luvas Karolos",
+        "pernas": "Calças Karolos"
+      }
+    },
+    {
+      "conjunto": "Conjunto Olivinus",
+      "pecas": {
+        "cabeha": "Coroa de Pedrilhante Olivinus",
+        "peitoral": "Robe Olivinus",
+        "luvas": "Luvas Olivinus",
+        "pernas": "Calças Olivinus"
+      }
+    },
+    {
+      "conjunto": "Conjunto dos Sábios Gêmeos",
+      "pecas": {
+        "cabeha": "Coroa de Pedrilhante dos Sábios Gêmeos",
+        "peitoral": "Robe dos Sábios Gêmeos",
+        "luvas": "Luvas dos Sábios Gêmeos",
+        "pernas": "Calças dos Sábios Gêmeos"
+      }
+    },
+    {
+      "conjunto": "Conjunto da Bruxa",
+      "pecas": {
+        "cabeha": "Coroa de Pedrilhante da Bruxa",
+        "peitoral": "Robe da Bruxa",
+        "luvas": "Luvas da Bruxa",
+        "pernas": "Calças da Bruxa"
+      }
+    },
+    {
+      "conjunto": "Conjunto Haima",
+      "pecas": {
+        "cabeha": "Coroa de Pedrilhante Haima",
+        "peitoral": "Robe Haima",
+        "luvas": "Luvas Haima",
+        "pernas": "Calças Haima"
+      }
+    },
+    {
+      "conjunto": "Conjunto Hierodas",
+      "pecas": {
+        "cabeha": "Coroa de Pedrilhante Hierodas",
+        "peitoral": "Robe Hierodas",
+        "luvas": "Luvas Hierodas",
+        "pernas": "Calças Hierodas"
+      }
+    },
+    {
+      "conjunto": "Conjunto Errante",
+      "pecas": {
+        "cabeha": "Capuz Errante",
+        "peitoral": "Robe Errante",
+        "luvas": "Luvas Errantes",
+        "pernas": "Calças Errantes"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Conspectus Raya Lucaria",
+      "pecas": {
+        "cabeha": "Máscara Raya Lucaria",
+        "peitoral": "Robe Raya Lucaria",
+        "luvas": "Luvas Raya Lucaria",
+        "pernas": "Calças Raya Lucaria"
+      }
+    }
+  ],
+  "Armaduras Religiosas e Sagradas": [
+    {
+      "conjunto": "Conjunto do Monge Negro",
+      "pecas": {
+        "cabeha": "Capuz do Monge Negro",
+        "peitoral": "Armadura do Monge Negro",
+        "luvas": "Luvas do Monge Negro",
+        "pernas": "Grevas do Monge Negro"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Monge do Fogo",
+      "pecas": {
+        "cabeha": "Capuz do Monge do Fogo",
+        "peitoral": "Armadura do Monge do Fogo",
+        "luvas": "Luvas do Monge do Fogo",
+        "pernas": "Grevas do Monge do Fogo"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Apóstolo da Pele Divina",
+      "pecas": {
+        "cabeha": "Capuz do Apóstolo da Pele Divina",
+        "peitoral": "Robe do Apóstolo da Pele Divina",
+        "luvas": "Braceletes do Apóstolo da Pele Divina",
+        "pernas": "Calças do Apóstolo da Pele Divina"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Nobre da Pele Divina",
+      "pecas": {
+        "cabeha": "Capuz do Nobre da Pele Divina",
+        "peitoral": "Robe do Nobre da Pele Divina",
+        "luvas": "Braceletes do Nobre da Pele Divina",
+        "pernas": "Calças do Nobre da Pele Divina"
+      }
+    },
+    {
+      "conjunto": "Conjunto da Donzela Dedo",
+      "pecas": {
+        "cabeha": "Capuz da Donzela Dedo",
+        "peitoral": "Vestes da Donzela Dedo",
+        "luvas": "Luvas da Donzela Dedo",
+        "pernas": "Sapatos da Donzela Dedo"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Goldmask",
+      "pecas": {
+        "cabeha": "Máscara Dourada Radiante",
+        "peitoral": "Trapos do Goldmask",
+        "luvas": "Braçadeiras Douradas",
+        "pernas": "Tanga Dourada"
+      }
+    }
+  ],
+  "Armaduras de Assassinos e Invasores": [
+    {
+      "conjunto": "Conjunto do Cutelo Negro",
+      "pecas": {
+        "cabeha": "Capuz do Cutelo Negro",
+        "peitoral": "Armadura do Cutelo Negro",
+        "luvas": "Luvas do Cutelo Negro",
+        "pernas": "Grevas do Cutelo Negro"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Raptor",
+      "pecas": {
+        "cabeha": "Máscara do Raptor",
+        "peitoral": "Penas Negras do Raptor",
+        "luvas": "Luvas do Raptor",
+        "pernas": "Grevas do Raptor"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Assassino Confessor",
+      "pecas": {
+        "cabeha": "Capuz Negro",
+        "peitoral": "Armadura Negra",
+        "luvas": "Luvas Negras",
+        "pernas": "Grevas Negras"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Night Maiden",
+      "pecas": {
+        "cabeha": "Coroa da Night Maiden",
+        "peitoral": "Armadura da Night Maiden",
+        "luvas": "Luvas da Night Maiden",
+        "pernas": "Grevas da Night Maiden"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Espelho Prateado",
+      "pecas": {
+        "cabeha": "Máscara do Espelho Prateado",
+        "peitoral": "Traje do Espelho Prateado",
+        "luvas": "Luvas do Espelho Prateado",
+        "pernas": "Calças do Espelho Prateado"
+      }
+    }
+  ],
+  "Armaduras Tribais e Bárbaras": [
+    {
+      "conjunto": "Conjunto do Ancestral",
+      "pecas": {
+        "cabeha": "Chifres Ancestrais",
+        "peitoral": "Traje Ancestral",
+        "luvas": "Braceletes Ancestrais",
+        "pernas": "Calças Ancestrais"
+      }
+    },
+    {
+      "conjunto": "Conjunto dos Seguidores",
+      "pecas": {
+        "cabeha": "Máscara dos Seguidores",
+        "peitoral": "Vestes dos Seguidores",
+        "luvas": "Luvas dos Seguidores",
+        "pernas": "Botas dos Seguidores"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Shaman",
+      "pecas": {
+        "cabeha": "Capuz do Shaman",
+        "peitoral": "Vestes do Shaman",
+        "luvas": "Luvas do Shaman",
+        "pernas": "Calças do Shaman"
+      }
+    }
+  ]
+}

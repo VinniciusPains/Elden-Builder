@@ -1,0 +1,366 @@
+{
+  "Escudos Pequenos": [
+    {
+      "nome": "Escudo Pequeno",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo Pequeno de Ferro",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Couro Vermelho",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Couro Azul",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo Aquecido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Madeira",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo da Fenda",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo Perfumado",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Invertido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Aço Inoxidável",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo da Donzela",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Aranha",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro Cuco",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro Cariano",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro Dourado",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro Gelmir",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro das Mausoléus",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro da Árvore",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro do Dragão",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro Banido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo da Chama Frenética",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo da Guilhotina",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Cristal",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Prata Albinaúrico",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Eclipse",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo da Ordem Áurea",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Térvore",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Madeira Pintada",
+      "cinza_fixa": null
+    }
+  ],
+  "Escudos Médios": [
+    {
+      "nome": "Escudo de Madeira Grande",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo Aquecido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Latão",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Ferro Azul",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Pedrilhante",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Escamas",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Pipa",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Pipa Azul-Dourado",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro Cuco",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro Cariano",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro Dourado",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro Gelmir",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro das Mausoléus",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro da Árvore",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Cavaleiro Banido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Cristal",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Eclipse",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo da Ordem Áurea",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Térvore",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Prata Albinaúrico",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo da Chama Frenética",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Madeira Pintada",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo da Lua de Nox",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo Espiralado",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo da Rosa Negra",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Homem-Serpente",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo do Guardião",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Escudo de Perfume",
+      "cinza_fixa": null
+    }
+  ],
+  "Grandes Escudos": [
+    {
+      "nome": "Grande Escudo de Madeira",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo de Ferro",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo da Torre",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo Dourado",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Eclipse",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo da Térvore",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo da Ordem Áurea",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Dragão",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo da Árvore Sentinela",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Cavaleiro Banido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Cavaleiro Dourado",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Cavaleiro Cariano",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Cavaleiro Gelmir",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Cavaleiro das Mausoléus",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Cavaleiro Cuco",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo de Cristal",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo de Formiga",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo da Face",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo de Espinhos",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo da Medusa",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Carrasco",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Ídolo",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo de Madeira Enorme",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo do Presságio",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Escudo da Porta Fingerprint",
+      "cinza_fixa": "Escudo Fingerprint"
+    },
+    {
+      "nome": "Grande Escudo de Um Olho",
+      "cinza_fixa": "Chama do Gigante"
+    },
+    {
+      "nome": "Grande Escudo do Brasão da Besta",
+      "cinza_fixa": null
+    }
+  ],
+  "Escudos Exclusivos / Únicos": [
+    {
+      "nome": "Escudo de Medusa",
+      "cinza_fixa": "Contágio"
+    },
+    {
+      "nome": "Escudo de Semblante",
+      "cinza_fixa": "Línguas de Fogo"
+    },
+    {
+      "nome": "Escudo de Chifre do Enviado",
+      "cinza_fixa": "Bolhas Oraculares"
+    },
+    {
+      "nome": "Escudo da Lua Cheia de Caria",
+      "cinza_fixa": "Retaliação Cariana"
+    },
+    {
+      "nome": "Escudo da Chama Frenética",
+      "cinza_fixa": "Chama Frenética"
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "Consumíveis : Cura, Vida e FP": [
+    {
+      "nome": "Frasco de Lágrimas Carmesins",
+      "efeito": "Restaura HP instantaneamente"
+    },
+    {
+      "nome": "Frasco de Lágrimas Cerúleas",
+      "efeito": "Restaura FP instantaneamente"
+    },
+    {
+      "nome": "Frasco do Elixir Magnífico",
+      "efeito": "Concede efeitos personalizados misturados nas Lágrimas Cristalinas"
+    },
+    {
+      "nome": "Bolus Neutralizante",
+      "efeito": "Alivia o acúmulo de veneno e cura o envenenamento"
+    },
+    {
+      "nome": "Bolus Clareador",
+      "efeito": "Alivia o acúmulo de sono"
+    },
+    {
+      "nome": "Bolus Conservante",
+      "efeito": "Alivia o acúmulo de Podridão Escarlate"
+    },
+    {
+      "nome": "Bolus Revigorante",
+      "efeito": "Alivia o acúmulo de congelamento"
+    },
+    {
+      "nome": "Bolus Desintoxicante",
+      "efeito": "Alivia o acúmulo de loucura"
+    },
+    {
+      "nome": "Carne Curada",
+      "efeito": "Aumenta temporariamente a robustez física"
+    },
+    {
+      "nome": "Carne Curada Branca",
+      "efeito": "Aumenta muito a robustez física por um tempo"
+    },
+    {
+      "nome": "Carne Exaltada",
+      "efeito": "Aumenta temporariamente o poder de ataque físico"
+    },
+    {
+      "nome": "Carne Exaltada Branca",
+      "efeito": "Aumenta muito o poder de ataque físico por um período"
+    },
+    {
+      "nome": "Orvalho Rejuvenescedor",
+      "efeito": "Alivia o acúmulo de morte instantânea"
+    },
+    {
+      "nome": "Bolinho Revigorante",
+      "efeito": "Restaura HP mas acumula um pouco de toxina"
+    },
+    {
+      "nome": "Bolinho Neutralizante",
+      "efeito": "Consumível rápido de cura de veneno"
+    },
+    {
+      "nome": "Bolinho Clareador",
+      "efeito": "Consumível rápido para acordar do sono"
+    },
+    {
+      "nome": "Bolinho Conservante",
+      "efeito": "Consumível rápido contra Podridão Escarlate"
+    }
+  ],
+  "Consumíveis : Buffs de Ataque e Defesa": [
+    {
+      "nome": "Fígado Seco Anti-Magia",
+      "efeito": "Aumenta temporariamente a negação de dano mágico"
+    },
+    {
+      "nome": "Fígado Seco Anti-Fogo",
+      "efeito": "Aumenta temporariamente a negação de dano de fogo"
+    },
+    {
+      "nome": "Fígado Seco Anti-Raio",
+      "efeito": "Aumenta temporariamente a negação de dano de raio"
+    },
+    {
+      "nome": "Fígado Seco Anti-Sagrado",
+      "efeito": "Aumenta temporariamente a negação de dano sagrado"
+    },
+    {
+      "nome": "Pé de Galinha em Conserva Dourado",
+      "efeito": "Aumenta a quantidade de Runas obtidas ao derrotar inimigos por um tempo"
+    },
+    {
+      "nome": "Pé de Galinha em Conserva Prateado",
+      "efeito": "Aumenta temporariamente a descoberta de itens (Discovery)"
+    },
+    {
+      "nome": "Pé de Galinha em Conserva de Quatro Dedos",
+      "efeito": "Aumenta os atributos de sorte e ganho de utilitários"
+    },
+    {
+      "nome": "Perfume Revigorante",
+      "efeito": "Garante uma bolha protetora e aumenta o ataque do usuário e aliados"
+    },
+    {
+      "nome": "Perfume de Ferro",
+      "efeito": "Aumenta drasticamente o equilíbrio e defesas, mas reduz a velocidade"
+    },
+    {
+      "nome": "Perfume da Uplifting",
+      "efeito": "Garante um escudo de negação de dano de uso único para a equipe"
+    },
+    {
+      "nome": "Perfume Ácido",
+      "efeito": "Reduz o poder de ataque dos inimigos atingidos pela névoa"
+    },
+    {
+      "nome": "Bolha Aromática",
+      "efeito": "Cria uma barreira mágica leve ao redor do jogador"
+    }
+  ],
+  "Consumíveis : Graxas de Arma": [
+    {
+      "nome": "Sebo Inflamável",
+      "efeito": "Imbui a arma com dano de fogo"
+    },
+    {
+      "nome": "Sebo Mágico",
+      "efeito": "Imbui a arma com dano mágico"
+    },
+    {
+      "nome": "Sebo Elétrico",
+      "efeito": "Imbui a arma com dano de raio"
+    },
+    {
+      "nome": "Sebo Sagrado",
+      "efeito": "Imbui a arma com dano sagrado"
+    },
+    {
+      "nome": "Sebo de Sangue",
+      "efeito": "Imbui a arma para causar acúmulo de sangramento"
+    },
+    {
+      "nome": "Sebo Venenoso",
+      "efeito": "Imbui a arma para causar envenenamento"
+    },
+    {
+      "nome": "Sebo Congelante",
+      "efeito": "Imbui a arma para causar congelamento"
+    },
+    {
+      "nome": "Sebo Soporífico",
+      "efeito": "Imbui a arma para induzir o sono nos inimigos"
+    },
+    {
+      "nome": "Sebo de Ferida de Dragão",
+      "efeito": "Garante bônus massivo de dano contra dragões"
+    },
+    {
+      "nome": "Sebo de Podridão",
+      "efeito": "Imbui a arma para causar Podridão Escarlate"
+    },
+    {
+      "nome": "Sebo Negro",
+      "efeito": "Imbui a arma com chamas pretas drenadoras de HP"
+    },
+    {
+      "nome": "Sebo de Escudo",
+      "efeito": "Aumenta a negação de dano e estabilidade do escudo imbuído"
+    }
+  ],
+  "Consumíveis : Graxas Drawstring": [
+    {
+      "nome": "Sebo Inflamável com Cordão",
+      "efeito": "Aplica fogo à arma instantaneamente, mas dura menos tempo"
+    },
+    {
+      "nome": "Sebo Mágico com Cordão",
+      "efeito": "Aplica magia à arma instantaneamente, mas dura menos tempo"
+    },
+    {
+      "nome": "Sebo Elétrico com Cordão",
+      "efeito": "Aplica raio à arma instantaneamente, mas dura menos tempo"
+    },
+    {
+      "nome": "Sebo Sagrado com Cordão",
+      "efeito": "Aplica dano sagrado à arma instantaneamente, mas dura menos tempo"
+    },
+    {
+      "nome": "Sebo de Sangue com Cordão",
+      "efeito": "Aplica sangramento à arma instantaneamente, mas dura menos tempo"
+    },
+    {
+      "nome": "Sebo Venenoso com Cordão",
+      "efeito": "Aplica veneno à arma instantaneamente, mas dura menos tempo"
+    },
+    {
+      "nome": "Sebo Congelante com Cordão",
+      "efeito": "Aplica congelamento à arma instantaneamente, mas dura menos tempo"
+    }
+  ],
+  "Consumíveis : Potes Ofensivos": [
+    {
+      "nome": "Pote de Fogo",
+      "efeito": "Arremessa um pote que causa dano de fogo básico"
+    },
+    {
+      "nome": "Pote de Fogo Pesado",
+      "efeito": "Causa dano de fogo escalonado com Força"
+    },
+    {
+      "nome": "Pote de Fogo Gigante",
+      "efeito": "Causa grande explosão de fogo com alto dano"
+    },
+    {
+      "nome": "Pote de Fogo Vermelho",
+      "efeito": "Causa dano de fogo focado em quebra de postura"
+    },
+    {
+      "nome": "Pote Vulcânico",
+      "efeito": "Gera uma nuvem de fumaça térmica que causa dano de fogo contínuo"
+    },
+    {
+      "nome": "Pote Relampejante",
+      "efeito": "Arremessa um pote que causa dano de raio"
+    },
+    {
+      "nome": "Pote Sagrado",
+      "efeito": "Causa dano sagrado, devastador contra Mortos-Vivos"
+    },
+    {
+      "nome": "Pote Mágico",
+      "efeito": "Arremessa um pote que causa dano mágico baseado em Inteligência"
+    },
+    {
+      "nome": "Pote Explosivo",
+      "efeito": "Causa uma detonação física imediata ao colidir"
+    },
+    {
+      "nome": "Pote de Magma",
+      "efeito": "Cria uma poça de lava fervente no chão"
+    },
+    {
+      "nome": "Pote de Enxame",
+      "efeito": "Gera uma nuvem de moscas de sangue que causa sangramento contínuo"
+    },
+    {
+      "nome": "Pote de Chamas Frenéticas",
+      "efeito": "Causa dano de fogo e inflige o status de loucura"
+    },
+    {
+      "nome": "Pote Relampejante Antigo",
+      "efeito": "Causa grande dano de raio vermelho em área"
+    }
+  ],
+  "Consumíveis : Potes de Status": [
+    {
+      "nome": "Pote Venenoso",
+      "efeito": "Cria uma névoa que acumula veneno rapidamente"
+    },
+    {
+      "nome": "Pote de Podridão",
+      "efeito": "Causa grande acúmulo de Podridão Escarlate no alvo"
+    },
+    {
+      "nome": "Pote Congelante",
+      "efeito": "Causa acúmulo massivo e instantâneo de congelamento"
+    },
+    {
+      "nome": "Pote de Sono",
+      "efeito": "Coloca inimigos e chefes vulneráveis para dormir instantaneamente"
+    },
+    {
+      "nome": "Pote de Óleo",
+      "efeito": "Cobre o alvo em óleo, dobrando o dano do próximo ataque de fogo recebido"
+    }
+  ],
+  "Consumíveis : Perfumes Ofensivos": [
+    {
+      "nome": "Névoa Venenosa Aromática",
+      "efeito": "Libera uma grande nuvem tóxica de curto alcance"
+    },
+    {
+      "nome": "Névoa Sangrenta Aromática",
+      "efeito": "Libera uma névoa que causa hemorragia nos oponentes"
+    },
+    {
+      "nome": "Spray Spark Aromático",
+      "efeito": "Dispara uma cortina de faíscas que causa alto dano de fogo à frente"
+    }
+  ],
+  "Consumíveis : Arremessáveis Ofensivos": [
+    {
+      "nome": "Adaga Arremessável",
+      "efeito": "Faca rápida para manter a postura do chefe ou puxar aggro"
+    },
+    {
+      "nome": "Kukri",
+      "efeito": "Lâmina de arremesso lenta que causa alto dano físico e acúmulo de sangramento"
+    },
+    {
+      "nome": "Pedrilhante Arremessável",
+      "efeito": "Dispara um pequeno feixe mágico consumível"
+    },
+    {
+      "nome": "Pedra de Gravidade",
+      "efeito": "Gera uma explosão de gravidade que puxa inimigos voadores para o chão"
+    },
+    {
+      "nome": "Pedra de Gravidade em Leque",
+      "efeito": "Dispara projéteis gravitacionais em um amplo leque frontal"
+    }
+  ],
+  "Consumíveis : Utilidade para Build": [
+    {
+      "nome": "Galho Enfeitiçado",
+      "efeito": "Encanta inimigos comuns para lutarem temporariamente ao seu lado"
+    },
+    {
+      "nome": "Galho Enfeitiçado de Bélico",
+      "efeito": "Variante de galho focada em alvos de maior porte"
+    },
+    {
+      "nome": "Pedra do Arco-Íris",
+      "efeito": "Serve para marcar caminhos ou testar se uma queda é mortal"
+    },
+    {
+      "nome": "Pedra Luminescente",
+      "efeito": "Ilumina áreas escuras ao redor do jogador"
+    },
+    {
+      "nome": "Véu Mimético",
+      "efeito": "Consome FP para transformar o jogador em um objeto do cenário (furtividade)"
+    },
+    {
+      "nome": "Ramo Sacrificial",
+      "efeito": "Talismã/consumível que impede a perda de runas ao morrer"
+    },
+    {
+      "nome": "Arco Rúnico",
+      "efeito": "Ativa os benefícios da Grande Runa que estiver equipada até a próxima morte"
+    }
+  ],
+  "Consumíveis : Multiplayer / PvP / Coop": [
+    {
+      "nome": "Remédio do Dedo Invocador",
+      "efeito": "Revela sinais de invocação cooperativa e competitiva no chão"
+    },
+    {
+      "nome": "Língua do Provocador",
+      "efeito": "Atrai invasores para o seu mundo sem precisar de um aliado coop"
+    },
+    {
+      "nome": "Dedo Sangrento",
+      "efeito": "Item reutilizável para invadir o mundo de outro jogador"
+    },
+    {
+      "nome": "Dedo Sangrento Festering",
+      "efeito": "Consumível de uso único para tentar invadir mundos alheios"
+    },
+    {
+      "nome": "Dedo Duelista",
+      "efeito": "Deixa um sinal vermelho para duelos PvP por consentimento"
+    },
+    {
+      "nome": "Dedo Separador",
+      "efeito": "Bane aliados invocados ou faz o jogador retornar ao seu próprio mundo"
+    },
+    {
+      "nome": "Efígie Dourada Pequena",
+      "efeito": "Envia um sinal de invocação cooperativa para as reservas ativas próximas"
+    },
+    {
+      "nome": "Efígie Vermelha Pequena",
+      "efeito": "Envia um sinal de duelo competitivo para as reservas ativas próximas"
+    },
+    {
+      "nome": "Anel Decodificador Azul",
+      "efeito": "Coloca o jogador na lista de prontidão para ajudar mundos invadidos"
+    },
+    {
+      "nome": "Anel Decodificador Branco",
+      "efeito": "Solicita automaticamente a ajuda de um Caçador Azul ao ser invadido"
+    }
+  ],
+  "Consumíveis : Utilizados em Builds Específicas": {
+    "Sangramento": [
+      "Kukri",
+      "Sebo de Sangue",
+      "Névoa Sangrenta Aromática",
+      "Pote de Enxame"
+    ],
+    "Podridão Escarlate": [
+      "Pote de Podridão",
+      "Sebo de Podridão"
+    ],
+    "Sono": [
+      "Sebo Soporífico",
+      "Pote de Sono"
+    ],
+    "Congelamento": [
+      "Sebo Congelante",
+      "Pote Congelante"
+    ],
+    "Veneno": [
+      "Sebo Venenoso",
+      "Pote Venenoso",
+      "Névoa Venenosa Aromática"
+    ],
+    "Fogo": [
+      "Sebo Inflamável",
+      "Pote de Fogo",
+      "Pote Vulcânico"
+    ],
+    "Relâmpago": [
+      "Sebo Elétrico",
+      "Pote Relampejante",
+      "Pote Relampejante Antigo"
+    ],
+    "Sagrado": [
+      "Sebo Sagrado",
+      "Pote Sagrado"
+    ],
+    "Magia": [
+      "Sebo Mágico",
+      "Pote Mágico"
+    ]
+  }
+}

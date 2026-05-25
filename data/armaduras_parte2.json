@@ -1,0 +1,721 @@
+{
+  "Armaduras Nobres e Reais": [
+    {
+      "conjunto": "Conjunto Real",
+      "pecas": {
+        "cabeça": "Capuz Real",
+        "peitoral": "Vestes Reais",
+        "luvas": "Luvas Reais",
+        "pernas": "Calças Reais"
+      }
+    },
+    {
+      "conjunto": "Conjunto da Consorte",
+      "pecas": {
+        "cabeça": "Coroa da Consorte",
+        "peitoral": "Robe da Consorte",
+        "luvas": "Luvas da Consorte",
+        "pernas": "Calças da Consorte"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Lorde",
+      "pecas": {
+        "cabeça": "Coroa do Lorde",
+        "peitoral": "Vestes do Lorde",
+        "luvas": "Luvas do Lorde",
+        "pernas": "Calças do Lorde"
+      }
+    },
+    {
+      "conjunto": "Conjunto da Rainha",
+      "pecas": {
+        "cabeça": "Coroa da Rainha",
+        "peitoral": "Robe da Rainha",
+        "luvas": "Luvas da Rainha",
+        "pernas": "Calças da Rainha"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Rennala",
+      "pecas": {
+        "cabeça": "Chapéu da Rainha da Lua Cheia",
+        "peitoral": "Robe de Rennala",
+        "luvas": "Braceletes de Rennala",
+        "pernas": "Saia de Rennala"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Malenia",
+      "pecas": {
+        "cabeça": "Elmo de Malenia",
+        "peitoral": "Armadura de Malenia",
+        "luvas": "Manoplas de Malenia",
+        "pernas": "Grevas de Malenia"
+      }
+    }
+  ],
+  "Armaduras Extremamente Raras e Secretas": [
+    {
+      "conjunto": "Conjunto do Cavaleiro Sangrento",
+      "pecas": {
+        "cabeça": "Elmo do Cavaleiro Sangrento",
+        "peitoral": "Armadura do Cavaleiro Sangrento",
+        "luvas": "Manoplas do Cavaleiro Sangrento",
+        "pernas": "Grevas do Cavaleiro Sangrento"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Cavaleiro Podre",
+      "pecas": {
+        "cabeça": "Elmo do Cavaleiro Podre",
+        "peitoral": "Armadura do Cavaleiro Podre",
+        "luvas": "Manoplas do Cavaleiro Podre",
+        "pernas": "Grevas do Cavaleiro Podre"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Duelista Podre",
+      "pecas": {
+        "cabeça": "Elmo do Duelista Podre",
+        "peitoral": "Manto do Duelista Podre",
+        "luvas": "Luvas do Duelista Podre",
+        "pernas": "Grevas do Duelista Podre"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Perfumista Depravado",
+      "pecas": {
+        "cabeça": "Capuz do Perfumista Depravado",
+        "peitoral": "Traje do Perfumista Depravado",
+        "luvas": "Luvas do Perfumista Depravado",
+        "pernas": "Calças do Perfumista Depravado"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Carneiro",
+      "pecas": {
+        "cabeça": "Capuz do Carneiro",
+        "peitoral": "Traje do Carneiro",
+        "luvas": "Luvas do Carneiro",
+        "pernas": "Botas do Carneiro"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Navegador",
+      "pecas": {
+        "cabeça": "Capuz do Navegador",
+        "peitoral": "Vestes do Navegador",
+        "luvas": "Luvas do Navegador",
+        "pernas": "Botas do Navegador"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Mercador Nômade",
+      "pecas": {
+        "cabeça": "Capuz do Mercador Nômade",
+        "peitoral": "Traje do Mercador Nômade",
+        "luvas": "Luvas do Mercador Nômade",
+        "pernas": "Botas do Mercador Nômade"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Mercador Azul",
+      "pecas": {
+        "cabeça": "Capuz do Mercador Azul",
+        "peitoral": "Traje do Mercador Azul",
+        "luvas": "Luvas do Mercador Azul",
+        "pernas": "Botas do Mercador Azul"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Mercador Sábio",
+      "pecas": {
+        "cabeça": "Capuz do Mercador Sábio",
+        "peitoral": "Traje do Mercador Sábio",
+        "luvas": "Luvas do Mercador Sábio",
+        "pernas": "Botas do Mercador Sábio"
+      }
+    }
+  ],
+  "Máscaras, Coroas e Capuzes Únicos": [
+    {
+      "nome": "Máscara Branca",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Máscara do Ancião",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Máscara da Confiança",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Máscara da Rainha Sem Forma",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Coroa de Marais",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Coroa do Governante",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Capuz do Criminoso",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Máscara de Ferro",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Máscara de Okina",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Máscara do Lobo Negro",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Máscara de Albinaúrico",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Cabeça de Polvo",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Cabeça de Polvo Terrível",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Máscara de Caveira",
+      "tipo": "Elmo"
+    }
+  ],
+  "Peças Únicas Sem Conjunto Completo": [
+    {
+      "nome": "Vestes do Campeão",
+      "tipo": "Peitoral"
+    },
+    {
+      "nome": "Traje Aristocrático",
+      "tipo": "Peitoral"
+    },
+    {
+      "nome": "Robe Aristocrático",
+      "tipo": "Peitoral"
+    },
+    {
+      "nome": "Vestes do Nobre",
+      "tipo": "Peitoral"
+    },
+    {
+      "nome": "Robe do Nobre",
+      "tipo": "Peitoral"
+    },
+    {
+      "nome": "Traje do Page",
+      "tipo": "Peitoral"
+    },
+    {
+      "nome": "Robe do Page",
+      "tipo": "Peitoral"
+    },
+    {
+      "nome": "Vestes do Vulgar Militia",
+      "tipo": "Peitoral"
+    },
+    {
+      "nome": "Traje do Executor",
+      "tipo": "Peitoral"
+    },
+    {
+      "nome": "Túnica do Camponês",
+      "tipo": "Peitoral"
+    },
+    {
+      "nome": "Roupa Simples",
+      "tipo": "Peitoral"
+    }
+  ],
+  "Variantes Alteradas de Armaduras": [
+    {
+      "conjunto": "Armadura do Cavaleiro Banido (Alterada)",
+      "pecas": {
+        "cabeça": "Elmo do Cavaleiro Banido Alterado",
+        "peitoral": "Armadura do Cavaleiro Banido Alterada",
+        "luvas": "Manoplas do Cavaleiro Banido",
+        "pernas": "Grevas do Cavaleiro Banido"
+      }
+    },
+    {
+      "conjunto": "Armadura de Radahn (Alterada)",
+      "pecas": {
+        "cabeça": "Elmo de Radahn",
+        "peitoral": "Armadura de Radahn Alterada",
+        "luvas": "Manoplas de Radahn",
+        "pernas": "Grevas de Radahn"
+      }
+    },
+    {
+      "conjunto": "Armadura do Exilado (Alterada)",
+      "pecas": {
+        "cabeça": "Capuz do Exilado",
+        "peitoral": "Armadura do Exilado Alterada",
+        "luvas": "Luvas do Exilado",
+        "pernas": "Grevas do Exilado"
+      }
+    },
+    {
+      "conjunto": "Armadura de Blaidd (Alterada)",
+      "pecas": {
+        "cabeça": "Máscara do Lobo Negro",
+        "peitoral": "Armadura de Blaidd Alterada",
+        "luvas": "Manoplas de Blaidd",
+        "pernas": "Grevas de Blaidd"
+      }
+    },
+    {
+      "conjunto": "Armadura do Cavaleiro Cariano (Alterada)",
+      "pecas": {
+        "cabeça": "Elmo do Cavaleiro Cariano",
+        "peitoral": "Armadura do Cavaleiro Cariano Alterada",
+        "luvas": "Manoplas do Cavaleiro Cariano",
+        "pernas": "Grevas do Cavaleiro Cariano"
+      }
+    },
+    {
+      "conjunto": "Armadura do Cavaleiro da Árvore (Alterada)",
+      "pecas": {
+        "cabeça": "Elmo do Cavaleiro da Árvore",
+        "peitoral": "Armadura do Cavaleiro da Árvore Alterada",
+        "luvas": "Manoplas do Cavaleiro da Árvore",
+        "pernas": "Grevas do Cavaleiro da Árvore"
+      }
+    }
+  ],
+  "Armaduras de NPCs Importantes": [
+    {
+      "conjunto": "Conjunto de Fia",
+      "pecas": {
+        "cabeça": "Capuz de Fia",
+        "peitoral": "Robe de Fia",
+        "luvas": "Luvas de Fia",
+        "pernas": "Calças de Fia"
+      }
+    },
+    {
+      "conjunto": "Conjunto de D",
+      "pecas": {
+        "cabeça": "Elmo de D",
+        "peitoral": "Armadura de D",
+        "luvas": "Luvas de D",
+        "pernas": "Grevas de D"
+      }
+    },
+    {
+      "conjunto": "Conjunto dos Restos Reais",
+      "pecas": {
+        "cabeça": "Elmo dos Restos Reais",
+        "peitoral": "Armadura dos Restos Reais",
+        "luvas": "Luvas dos Restos Reais",
+        "pernas": "Grevas dos Restos Reais"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Gideon",
+      "pecas": {
+        "cabeça": null,
+        "peitoral": "Robe do Onisciente",
+        "luvas": "Luvas do Onisciente",
+        "pernas": "Botas do Onisciente"
+      }
+    }
+  ],
+  "Armaduras de Soldados e Facções": [
+    {
+      "conjunto": "Conjunto do Soldado de Godrick",
+      "pecas": {
+        "cabeça": "Elmo do Soldado de Godrick",
+        "peitoral": "Armadura do Soldado de Godrick",
+        "luvas": "Luvas do Soldado de Godrick",
+        "pernas": "Grevas do Soldado de Godrick"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Soldado de Raya Lucaria",
+      "pecas": {
+        "cabeça": "Elmo do Soldado de Raya Lucaria",
+        "peitoral": "Armadura do Soldado de Raya Lucaria",
+        "luvas": "Luvas do Soldado de Raya Lucaria",
+        "pernas": "Grevas do Soldado de Raya Lucaria"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Soldado de Leyndell",
+      "pecas": {
+        "cabeça": "Elmo do Soldado de Leyndell",
+        "peitoral": "Armadura do Soldado de Leyndell",
+        "luvas": "Luvas do Soldado de Leyndell",
+        "pernas": "Grevas do Soldado de Leyndell"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Soldado de Radahn",
+      "pecas": {
+        "cabeça": "Elmo do Soldado de Radahn",
+        "peitoral": "Armadura do Soldado de Radahn",
+        "luvas": "Luvas do Soldado de Radahn",
+        "pernas": "Grevas do Soldado de Radahn"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Soldado do Mausoléu",
+      "pecas": {
+        "cabeça": "Elmo do Soldado do Mausoléu",
+        "peitoral": "Armadura do Soldado do Mausoléu",
+        "luvas": "Luvas do Soldado do Mausoléu",
+        "pernas": "Grevas do Soldado do Mausoléu"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Soldado da Haligtree",
+      "pecas": {
+        "cabeça": "Elmo do Soldado da Haligtree",
+        "peitoral": "Armadura do Soldado da Haligtree",
+        "luvas": "Luvas do Soldado da Haligtree",
+        "pernas": "Grevas do Soldado da Haligtree"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Soldado Vulcânico",
+      "pecas": {
+        "cabeça": "Elmo do Soldado Vulcânico",
+        "peitoral": "Armadura do Soldado Vulcânico",
+        "luvas": "Luvas do Soldado Vulcânico",
+        "pernas": "Grevas do Soldado Vulcânico"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Soldado Marionete",
+      "pecas": {
+        "cabeça": "Cabeça de Marionete",
+        "peitoral": "Armadura de Marionete",
+        "luvas": "Luvas de Marionete",
+        "pernas": "Grevas de Marionete"
+      }
+    }
+  ],
+  "Armaduras de Inimigos Comuns": [
+    {
+      "conjunto": "Conjunto do Aristocrata",
+      "pecas": {
+        "cabeça": "Chapéu Aristocrático",
+        "peitoral": "Traje Aristocrático",
+        "luvas": "Luvas Aristocráticas",
+        "pernas": "Calças Aristocráticas"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Nobre Viajante",
+      "pecas": {
+        "cabeça": "Capuz do Nobre Viajante",
+        "peitoral": "Vestes do Nobre Viajante",
+        "luvas": "Luvas do Nobre Viajante",
+        "pernas": "Botas do Nobre Viajante"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Camponês",
+      "pecas": {
+        "cabeça": "Bandana do Camponês",
+        "peitoral": "Túnica do Camponês",
+        "luvas": "Luvas do Camponês",
+        "pernas": "Botas do Camponês"
+      }
+    },
+    {
+      "conjunto": "Conjunto da Milícia Vulgar",
+      "pecas": {
+        "cabeça": "Capuz da Milícia Vulgar",
+        "peitoral": "Vestes da Milícia Vulgar",
+        "luvas": "Luvas da Milícia Vulgar",
+        "pernas": "Botas da Milícia Vulgar"
+      }
+    },
+    {
+      "conjunto": "Conjunto Albinaúrico",
+      "pecas": {
+        "cabeça": "Máscara Albinaúrica",
+        "peitoral": "Armadura Albinaúrica",
+        "luvas": "Luvas Albinaúricas",
+        "pernas": "Grevas Albinaúricas"
+      }
+    }
+  ],
+  "Armaduras de Facções Menores e Inimigos Especiais": [
+    {
+      "conjunto": "Conjunto dos Seguidores Ancestrais",
+      "pecas": {
+        "cabeça": "Chifres dos Seguidores",
+        "peitoral": "Vestes dos Seguidores",
+        "luvas": "Braceletes dos Seguidores",
+        "pernas": "Calças dos Seguidores"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Homem-Serpente",
+      "pecas": {
+        "cabeça": "Máscara do Homem-Serpente",
+        "peitoral": "Armadura do Homem-Serpente",
+        "luvas": "Luvas do Homem-Serpente",
+        "pernas": "Grevas do Homem-Serpente"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Guardião da Árvore Menor",
+      "pecas": {
+        "cabeça": "Máscara do Guardião",
+        "peitoral": "Vestes do Guardião",
+        "luvas": "Braçadeiras do Guardião",
+        "pernas": "Grevas do Guardião"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Oráculo",
+      "pecas": {
+        "cabeça": "Máscara do Oráculo",
+        "peitoral": "Vestes do Oráculo",
+        "luvas": "Luvas do Oráculo",
+        "pernas": "Botas do Oráculo"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Sacerdote da Morte",
+      "pecas": {
+        "cabeça": "Capuz do Sacerdote da Morte",
+        "peitoral": "Vestes do Sacerdote da Morte",
+        "luvas": "Luvas do Sacerdote da Morte",
+        "pernas": "Botas do Sacerdote da Morte"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Caçador de Dedos",
+      "pecas": {
+        "cabeça": "Capuz do Caçador de Dedos",
+        "peitoral": "Vestes do Caçador de Dedos",
+        "luvas": "Luvas do Caçador de Dedos",
+        "pernas": "Botas do Caçador de Dedos"
+      }
+    }
+  ],
+  "Armaduras de Chefes e Semideuses": [
+    {
+      "conjunto": "Conjunto de Godrick",
+      "pecas": {
+        "cabeça": null,
+        "peitoral": "Vestes Reais de Godrick",
+        "luvas": "Braçadeiras Reais",
+        "pernas": "Grevas Reais"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Morgott",
+      "pecas": {
+        "cabeça": "Coroa de Morgott",
+        "peitoral": "Vestes Reais de Morgott",
+        "luvas": "Braçadeiras Reais",
+        "pernas": "Grevas Reais"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Mohg",
+      "pecas": {
+        "cabeça": "Chifres de Mohg",
+        "peitoral": "Robe de Mohg",
+        "luvas": "Braceletes de Mohg",
+        "pernas": "Tanga de Mohg"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Rykard",
+      "pecas": {
+        "cabeça": "Máscara do Senhor da Blasfêmia",
+        "peitoral": "Vestes do Senhor da Blasfêmia",
+        "luvas": "Luvas da Blasfêmia",
+        "pernas": "Grevas da Blasfêmia"
+      }
+    },
+    {
+      "conjunto": "Conjunto da Rainha Marika",
+      "pecas": {
+        "cabeça": "Véu de Marika",
+        "peitoral": "Vestes de Marika",
+        "luvas": "Braceletes de Marika",
+        "pernas": "Saia de Marika"
+      }
+    },
+    {
+      "conjunto": "Conjunto de Radagon",
+      "pecas": {
+        "cabeça": null,
+        "peitoral": "Vestes de Radagon",
+        "luvas": "Braceletes de Radagon",
+        "pernas": "Grevas de Radagon"
+      }
+    }
+  ],
+  "Armaduras Relacionadas à Chama Frenética": [
+    {
+      "conjunto": "Conjunto da Chama Frenética",
+      "pecas": {
+        "cabeça": "Capuz da Chama Frenética",
+        "peitoral": "Vestes da Chama Frenética",
+        "luvas": "Luvas da Chama Frenética",
+        "pernas": "Calças da Chama Frenética"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Vilarejo Frenético",
+      "pecas": {
+        "cabeça": "Capuz Frenético",
+        "peitoral": "Traje Frenético",
+        "luvas": "Luvas Frenéticas",
+        "pernas": "Botas Frenéticas"
+      }
+    }
+  ],
+  "Armaduras Ligadas ao Sangue e Dinastia Mohgwyn": [
+    {
+      "conjunto": "Conjunto do Cirurgião de Guerra",
+      "pecas": {
+        "cabeça": "Máscara Branca",
+        "peitoral": "Traje do Cirurgião de Guerra",
+        "luvas": "Luvas do Cirurgião de Guerra",
+        "pernas": "Calças do Cirurgião de Guerra"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Nobre Sanguíneo",
+      "pecas": {
+        "cabeça": "Capuz do Nobre Sanguíneo",
+        "peitoral": "Robe do Nobre Sanguíneo",
+        "luvas": "Luvas do Nobre Sanguíneo",
+        "pernas": "Calças do Nobre Sanguíneo"
+      }
+    }
+  ],
+  "Roupas Simples, Rasgadas e Comuns": [
+    {
+      "conjunto": "Conjunto do Plebeu",
+      "pecas": {
+        "cabeça": "Bandana do Plebeu",
+        "peitoral": "Traje do Plebeu",
+        "luvas": null,
+        "pernas": "Calças do Plebeu"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Peregrino",
+      "pecas": {
+        "cabeça": "Capuz do Peregrino",
+        "peitoral": "Vestes do Peregrino",
+        "luvas": "Luvas do Peregrino",
+        "pernas": "Botas do Peregrino"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Viajante",
+      "pecas": {
+        "cabeça": "Capuz do Viajante",
+        "peitoral": "Vestes do Viajante",
+        "luvas": "Luvas do Viajante",
+        "pernas": "Botas do Viajante"
+      }
+    },
+    {
+      "conjunto": "Conjunto do Mendigo",
+      "pecas": {
+        "cabeça": "Capuz Rasgado",
+        "peitoral": "Roupas Rasgadas",
+        "luvas": null,
+        "pernas": "Calças Rasgadas"
+      }
+    }
+  ],
+  "Capacetes Monstruosos e Itens Cômicos": [
+    {
+      "nome": "Cabeça de Albinaúrico",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Cabeça de Imp (Lobo)",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Cabeça de Imp (Ancião)",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Cabeça de Imp (Língua)",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Cabeça de Imp (Presas)",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Cabeça de Imp (Cadáver)",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Cabeça de Lobo",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Cabeça de Marionete",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Máscara do Agouro",
+      "tipo": "Elmo"
+    },
+    {
+      "nome": "Máscara de Prata",
+      "tipo": "Elmo"
+    }
+  ],
+  "Conjuntos Quase Exclusivamente Cosméticos": [
+    {
+      "conjunto": "Conjunto Festivo",
+      "pecas": {
+        "cabeça": "Capuz Festivo",
+        "peitoral": "Traje Festivo",
+        "luvas": "Luvas Festivas",
+        "pernas": "Botas Festivas"
+      }
+    },
+    {
+      "conjunto": "Conjunto da Dançarina",
+      "pecas": {
+        "cabeça": "Véu da Dançarina",
+        "peitoral": "Traje da Dançarina",
+        "luvas": "Braceletes da Dançarina",
+        "pernas": "Calças da Dançarina"
+      }
+    },
+    {
+      "conjunto": "Conjunto Nômade Elegante",
+      "pecas": {
+        "cabeça": "Capuz Elegante",
+        "peitoral": "Vestes Elegantes",
+        "luvas": "Luvas Elegantes",
+        "pernas": "Botas Elegantes"
+      }
+    }
+  ]
+}

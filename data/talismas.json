@@ -1,0 +1,410 @@
+{
+  "Talismãs de Vida, HP e Cura": [
+    {
+      "nome": "Medalhão de Âmbar Carmesim",
+      "efeito": "Aumenta o HP máximo"
+    },
+    {
+      "nome": "Medalhão de Âmbar Carmesim +1",
+      "efeito": "Aumenta consideravelmente o HP máximo"
+    },
+    {
+      "nome": "Medalhão de Âmbar Carmesim +2",
+      "efeito": "Aumenta grandemente o HP máximo"
+    },
+    {
+      "nome": "Favor da Térvore",
+      "efeito": "Aumenta ligeiramente o HP máximo, estamina e carga de equipamento"
+    },
+    {
+      "nome": "Favor da Térvore +1",
+      "efeito": "Aumenta o HP máximo, estamina e carga de equipamento"
+    },
+    {
+      "nome": "Favor da Térvore +2",
+      "efeito": "Aumenta consideravelmente o HP máximo, estamina e carga de equipamento"
+    },
+    {
+      "nome": "Orvalho Abençoado",
+      "efeito": "Gradualmente restaura HP ao longo do tempo"
+    },
+    {
+      "nome": "Talismã do Escudo de Pérola",
+      "efeito": "Aumenta a negação de danos não-físicos"
+    },
+    {
+      "nome": "Talismã do Escudo de Pérola +1",
+      "efeito": "Aumenta consideravelmente a negação de danos não-físicos"
+    },
+    {
+      "nome": "Talismã do Escudo de Pérola +2",
+      "efeito": "Aumenta grandemente a negação de danos não-físicos"
+    },
+    {
+      "nome": "Grande Escudo do Brasão do Dragão",
+      "efeito": "Aumenta a negação de dano físico"
+    },
+    {
+      "nome": "Grande Escudo do Brasão do Dragão +1",
+      "efeito": "Aumenta consideravelmente a negação de dano físico"
+    },
+    {
+      "nome": "Grande Escudo do Brasão do Dragão +2",
+      "efeito": "Aumenta grandemente a negação de dano físico"
+    },
+    {
+      "nome": "Grande Escudo do Brasão do Dragão +3",
+      "efeito": "Maximiza a negação de dano físico"
+    },
+    {
+      "nome": "Talismã do Escudo de Brasão",
+      "efeito": "Aumenta a negação de dano físico geral"
+    },
+    {
+      "nome": "Talismã do Escudo Mágico",
+      "efeito": "Aumenta a negação de dano mágico"
+    },
+    {
+      "nome": "Talismã do Escudo Flamejante",
+      "efeito": "Aumenta a negação de dano de fogo"
+    },
+    {
+      "nome": "Talismã do Escudo Relâmpago",
+      "efeito": "Aumenta a negação de dano de raio"
+    },
+    {
+      "nome": "Talismã do Escudo Sagrado",
+      "efeito": "Aumenta a negação de dano sagrado"
+    }
+  ],
+  "Talismãs de FP e Resistência": [
+    {
+      "nome": "Medalhão de Âmbar Cerúleo",
+      "efeito": "Aumenta o FP máximo"
+    },
+    {
+      "nome": "Medalhão de Âmbar Cerúleo +1",
+      "efeito": "Aumenta consideravelmente o FP máximo"
+    },
+    {
+      "nome": "Medalhão de Âmbar Cerúleo +2",
+      "efeito": "Aumenta grandemente o FP máximo"
+    },
+    {
+      "nome": "Medalhão de Âmbar Verde",
+      "efeito": "Aumenta a estamina máxima"
+    },
+    {
+      "nome": "Medalhão de Âmbar Verde +1",
+      "efeito": "Aumenta consideravelmente a estamina máxima"
+    },
+    {
+      "nome": "Medalhão de Âmbar Verde +2",
+      "efeito": "Aumenta grandemente a estamina máxima"
+    },
+    {
+      "nome": "Tartaruga Verde",
+      "efeito": "Aumenta a velocidade de recuperação de estamina"
+    },
+    {
+      "nome": "Tartaruga Verde Dupla",
+      "efeito": "Aumenta grandemente a velocidade de recuperação de estamina"
+    }
+  ],
+  "Talismãs de Atributos": {
+    "Vitalidade / Resistência": [
+      {
+        "nome": "Selo de Radagon",
+        "efeito": "Aumenta atributos físicos, mas aumenta o dano recebido"
+      },
+      {
+        "nome": "Fonte de Radagon",
+        "efeito": "Aumenta grandemente atributos físicos, mas aumenta o dano recebido"
+      }
+    ],
+    "Inteligência / Fé / Arcano": [
+      {
+        "nome": "Selo de Marika",
+        "efeito": "Aumenta atributos mágicos/sagrados, mas aumenta o dano recebido"
+      },
+      {
+        "nome": "Fonte de Marika",
+        "efeito": "Aumenta grandemente atributos mágicos/sagrados, mas aumenta o dano recebido"
+      }
+    ],
+    "Força": [
+      {
+        "nome": "Talismã da Espada Estelar",
+        "efeito": "Aumenta a Força"
+      }
+    ],
+    "Destreza": [
+      {
+        "nome": "Herança Protética",
+        "efeito": "Aumenta a Destreza"
+      }
+    ]
+  },
+  "Talismãs de Equipamento e Peso": [
+    {
+      "nome": "Arsenal do Grande Jarro",
+      "efeito": "Aumenta massivamente a carga máxima de equipamento"
+    },
+    {
+      "nome": "Talismã Arsenal",
+      "efeito": "Aumenta a carga máxima de equipamento"
+    },
+    {
+      "nome": "Talismã Arsenal +1",
+      "efeito": "Aumenta consideravelmente a carga máxima de equipamento"
+    }
+  ],
+  "Talismãs de Feitiçaria e Encantamentos": [
+    {
+      "nome": "Ícone de Radagon",
+      "efeito": "Encurta o tempo de conjuração de feitiços e encantamentos"
+    },
+    {
+      "nome": "Ícone de Godfrey",
+      "efeito": "Aumenta o poder de ataque de feitiços, encantamentos e habilidades carregadas"
+    },
+    {
+      "nome": "Massa de Pedrilhante",
+      "efeito": "Aumenta grandemente a potência de feitiçarias"
+    },
+    {
+      "nome": "Tela de Pedrilhante",
+      "efeito": "Aumenta a potência de feitiçarias"
+    },
+    {
+      "nome": "Talismã do Velho Lorde",
+      "efeito": "Estende a duração do efeito dos feitiços e encantamentos"
+    },
+    {
+      "nome": "Tela do Rebanho",
+      "efeito": "Aumenta grandemente a potência de encantamentos"
+    },
+    {
+      "nome": "Tela Fiel",
+      "efeito": "Aumenta a potência de encantamentos"
+    }
+  ],
+  "Talismãs de Dano Físico": [
+    {
+      "nome": "Insígnia da Espada Alada",
+      "efeito": "Aumenta o poder de ataque com ataques sucessivos"
+    },
+    {
+      "nome": "Insígnia da Espada Alada Apodrecida",
+      "efeito": "Aumenta grandemente o poder de ataque com ataques sucessivos"
+    },
+    {
+      "nome": "Próteses de Millicent",
+      "efeito": "Aumenta a destreza e eleva o poder de ataque com ataques sucessivos"
+    },
+    {
+      "nome": "Exultação do Lorde do Sangue",
+      "efeito": "Aumenta o poder de ataque quando ocorre sangramento por perto"
+    },
+    {
+      "nome": "Exultação do Kindred da Podridão",
+      "efeito": "Aumenta o poder de ataque quando ocorre envenenamento ou podridão por perto"
+    },
+    {
+      "nome": "Fragmento de Alexandre",
+      "efeito": "Aumenta grandemente o poder de ataque das habilidades de armas"
+    },
+    {
+      "nome": "Fragmento de Jarro Guerreiro",
+      "efeito": "Aumenta o poder de ataque das habilidades de armas"
+    },
+    {
+      "nome": "Talismã da Espada Ritual",
+      "efeito": "Aumenta o poder de ataque quando o HP está no máximo"
+    },
+    {
+      "nome": "Talismã do Escudo Ritual",
+      "efeito": "Aumenta a negação de danos quando o HP está no máximo"
+    },
+    {
+      "nome": "Talismã da Adaga",
+      "efeito": "Aumenta o dano de ataques críticos (repostes e backstabs)"
+    },
+    {
+      "nome": "Talismã da Lança",
+      "efeito": "Aumenta os contra-ataques de armas de estocagem"
+    },
+    {
+      "nome": "Talismã da Garra",
+      "efeito": "Aumenta o dano de ataques de pulo"
+    },
+    {
+      "nome": "Talismã do Machado",
+      "efeito": "Aumenta o dano de ataques carregados"
+    },
+    {
+      "nome": "Talismã do Martelo",
+      "efeito": "Aumenta a perda de estamina do inimigo ao bloquear ataques"
+    },
+    {
+      "nome": "Talismã da Flecha",
+      "efeito": "Aumenta o dano de ataques de projéteis e arcos"
+    },
+    {
+      "nome": "Talismã da Espada Curva",
+      "efeito": "Aumenta o dano de contra-ataques após uma defesa"
+    },
+    {
+      "nome": "Talismã da Espada Gêmea",
+      "efeito": "Aumenta o golpe final de ataques sucessivos"
+    }
+  ],
+  "Talismãs de Postura, Defesa e Contra-ataque": [
+    {
+      "nome": "Talismã Touro-Cabra",
+      "efeito": "Aumenta o Equilíbrio (Poise)"
+    },
+    {
+      "nome": "Encanto do Chifre Ancestral",
+      "efeito": "Restaura FP ao derrotar inimigos"
+    },
+    {
+      "nome": "Encanto do Chifre Espiritual",
+      "efeito": "Restaura uma pequena quantidade de FP ao eliminar alvos"
+    },
+    {
+      "nome": "Encanto do Chifre Purificado",
+      "efeito": "Aumenta o foco e foco espiritual"
+    },
+    {
+      "nome": "Talismã do Companheiro Fiel",
+      "efeito": "Reduz o dano recebido por ataques críticos pelas costas"
+    }
+  ],
+  "Talismãs de Status Negativos e Resistências": {
+    "Imunidade": [
+      {
+        "nome": "Amuleto de Chifre Imunizante",
+        "efeito": "Aumenta a imunidade (resistência a veneno e podridão)"
+      },
+      {
+        "nome": "Amuleto de Chifre Imunizante +1",
+        "efeito": "Aumenta grandemente a imunidade"
+      }
+    ],
+    "Robustez": [
+      {
+        "nome": "Amuleto de Chifre Robustecente",
+        "efeito": "Aumenta a robustez (resistência a sangramento e congelamento)"
+      },
+      {
+        "nome": "Amuleto de Chifre Robustecente +1",
+        "efeito": "Aumenta grandemente a robustez"
+      }
+    ],
+    "Foco": [
+      {
+        "nome": "Amuleto de Chifre Clareador",
+        "efeito": "Aumenta o foco (resistência a sono e loucura)"
+      },
+      {
+        "nome": "Amuleto de Chifre Clareador +1",
+        "efeito": "Aumenta grandemente o foco"
+      }
+    ],
+    "Vitalidade": [
+      {
+        "nome": "Amuleto de Chifre Revigorante",
+        "efeito": "Aumenta a vitalidade (resistência à morte instantânea)"
+      },
+      {
+        "nome": "Amuleto de Chifre Revigorante +1",
+        "efeito": "Aumenta grandemente a vitalidade"
+      }
+    ]
+  },
+  "Talismãs de Utilidade Geral": [
+    {
+      "nome": "Adaga Carmesim do Assassino",
+      "efeito": "Restaura HP ao realizar acertos críticos"
+    },
+    {
+      "nome": "Adaga Cerúlea do Assassino",
+      "efeito": "Restaura FP ao realizar acertos críticos"
+    },
+    {
+      "nome": "Talismã da Semente Carmesim",
+      "efeito": "Aumenta a restauração de HP de Frascos de Lágrimas Carmesins"
+    },
+    {
+      "nome": "Talismã da Semente Cerúlea",
+      "efeito": "Aumenta a restauração de FP de Frascos de Lágrimas Cerúleas"
+    },
+    {
+      "nome": "Talismã da Pena de Ramo Vermelho",
+      "efeito": "Aumenta o poder de ataque quando o HP está baixo"
+    },
+    {
+      "nome": "Talismã da Pena de Ramo Azul",
+      "efeito": "Aumenta a negação de dano quando o HP está baixo"
+    },
+    {
+      "nome": "Talismã do Gato Longo",
+      "efeito": "Anula o dano de queda (mas não salva de quedas fatais)"
+    },
+    {
+      "nome": "Espelho do Anfitrião",
+      "efeito": "Faz o portador parecer o Anfitrião dos Dedos mesmo como fantasma"
+    },
+    {
+      "nome": "Espelho do Trapaceiro",
+      "efeito": "Faz o portador parecer um fantasma cooperativo"
+    },
+    {
+      "nome": "Véu Ocultador",
+      "efeito": "Oculta o portador de inimigos distantes ao agachar"
+    },
+    {
+      "nome": "Talismã do Escorpião Mágico",
+      "efeito": "Aumenta o dano mágico, mas aumenta o dano físico recebido"
+    },
+    {
+      "nome": "Talismã do Escorpião de Fogo",
+      "efeito": "Aumenta o dano de fogo, mas aumenta o dano físico recebido"
+    },
+    {
+      "nome": "Talismã do Escorpião Relâmpago",
+      "efeito": "Aumenta o dano de raio, mas aumenta o dano físico recebido"
+    },
+    {
+      "nome": "Talismã do Escorpião Sagrado",
+      "efeito": "Aumenta o dano sagrado, mas aumenta o dano físico recebido"
+    },
+    {
+      "nome": "Lua de Nokstella",
+      "efeito": "Aumenta os slots de memorização de feitiços/encantamentos"
+    }
+  ],
+  "Talismãs Relacionados a Arcos e Projéteis": [
+    {
+      "nome": "Talismã Ferrão de Flecha",
+      "efeito": "Aumenta o dano de ataques perfurantes com arco"
+    },
+    {
+      "nome": "Talismã Alcance da Flecha",
+      "efeito": "Aumenta o alcance efetivo de arcos e bestas"
+    }
+  ],
+  "Talismãs de Furtividade": [
+    {
+      "nome": "Véu Ocultador",
+      "efeito": "Torna o jogador invisível a longa distância se estiver agachado"
+    }
+  ],
+  "Talismãs Únicos e Especiais": [
+    {
+      "nome": "Pústula do Príncipe da Morte",
+      "efeito": "Aumenta drasticamente a vitalidade contra morte"
+    }
+  ]
+}

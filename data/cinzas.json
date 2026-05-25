@@ -1,0 +1,179 @@
+{
+  "Cinzas de Guerra — Afinidade Padrão": [
+    "Golpe Giratório",
+    "Determinação",
+    "Determinação Real do Cavaleiro",
+    "Passo Rápido",
+    "Passo do Cão de Caça",
+    "Investida",
+    "Impulso",
+    "Chute",
+    "Pisão",
+    "Pisão (Varredura)",
+    "Pisão (Corte Superior)",
+    "Corte Giratório",
+    "Talho Giratório",
+    "Talho Selvagem",
+    "Talho Impetuoso",
+    "Talho Repetido",
+    "Tempestade de Espadas",
+    "Dança da Espada",
+    "Dança da Espada Dupla",
+    "Lâmina Giratória",
+    "Investida Perfurante",
+    "Estocada Impelente",
+    "Estocada Empaladora",
+    "Golpe Aéreo",
+    "Garra do Leão",
+    "Golpe do Gigante",
+    "Impacto",
+    "Rugido Bárbaro",
+    "Rugido de Guerra",
+    "Rugido do Troll",
+    "Grito do Comandante",
+    "Chama Vermelha",
+    "Golpe Flamejante",
+    "Ataque da Tempestade",
+    "Chamado da Tempestade",
+    "Lâmina Tempestuosa",
+    "Assalto Tempestuoso",
+    "Tempestade",
+    "Golpe do Vácuo",
+    "Terremoto Hoarah Loux",
+    "Sacudida Sísmica",
+    "Terra Sagrada",
+    "Voto Dourado",
+    "Caça aos Gigantes",
+    "Trovão",
+    "Relâmpago de Honed",
+    "Golpe Relâmpago",
+    "Relâmpago Congelante",
+    "Névoa Congelante",
+    "Névoa Venenosa",
+    "Névoa Sangrenta",
+    "Lâmina Sagrada",
+    "Ordem Sagrada",
+    "Lâmina Sagrada Compartilhada",
+    "Chama Sagrada",
+    "Oração de Golpe",
+    "Parede Dourada",
+    "Barricada de Escudo",
+    "Escudo Cariano",
+    "Retaliação Cariana",
+    "Retaliação Dourada",
+    "Sem Habilidade"
+  ],
+  "Cinzas de Guerra — Afinidade Pesada": [
+    "Rugido Bárbaro",
+    "Rugido de Guerra",
+    "Rugido do Troll",
+    "Garra do Leão",
+    "Impacto",
+    "Pisão",
+    "Pisão (Varredura)",
+    "Pisão (Corte Superior)",
+    "Golpe do Gigante",
+    "Sacudida Sísmica",
+    "Terremoto Hoarah Loux"
+  ],
+  "Cinzas de Guerra — Afinidade Afiada": [
+    "Passo Rápido",
+    "Passo do Cão de Caça",
+    "Talho Impetuoso",
+    "Talho Repetido",
+    "Golpe Aéreo",
+    "Investida Perfurante",
+    "Estocada Impelente",
+    "Estocada Empaladora",
+    "Dança da Espada",
+    "Dança da Espada Dupla"
+  ],
+  "Cinzas de Guerra — Afinidade Qualidade": [
+    "Determinação",
+    "Determinação Real do Cavaleiro",
+    "Corte Giratório",
+    "Talho Giratório",
+    "Talho Selvagem",
+    "Investida",
+    "Impulso"
+  ],
+  "Cinzas de Guerra — Afinidade Mágica": [
+    "Grande Espada Cariana",
+    "Corte de Pedrilhante",
+    "Dardo de Pedrilhante",
+    "Nebulosa",
+    "Terra Mágica",
+    "Giro Lorettano",
+    "Lâmina Falanx Cariana",
+    "Retaliação Cariana",
+    "Escudo Cariano"
+  ],
+  "Cinzas de Guerra — Afinidade Gélida": [
+    "Névoa Congelante",
+    "Relâmpago Congelante",
+    "Machado Congelado",
+    "Giro Congelante"
+  ],
+  "Cinzas de Guerra — Afinidade Flamejante": [
+    "Golpe Flamejante",
+    "Chama Vermelha",
+    "Prelado Flamejante",
+    "Assalto do Prelado"
+  ],
+  "Cinzas de Guerra — Afinidade Sagrada": [
+    "Terra Sagrada",
+    "Voto Dourado",
+    "Ordem Sagrada",
+    "Lâmina Sagrada",
+    "Lâmina Sagrada Compartilhada",
+    "Oração de Golpe",
+    "Parede Dourada",
+    "Retaliação Dourada"
+  ],
+  "Cinzas de Guerra — Afinidade Elétrica": [
+    "Trovão",
+    "Golpe Relâmpago",
+    "Relâmpago de Honed"
+  ],
+  "Cinzas de Guerra — Afinidade Venenosa": [
+    "Névoa Venenosa",
+    "Mariposa Venenosa"
+  ],
+  "Cinzas de Guerra — Afinidade Sangrenta": [
+    "Talho Sangrento",
+    "Lâmina Sangrenta",
+    "Imposto Sangrento",
+    "Névoa Sangrenta",
+    "Seppuku"
+  ],
+  "Cinzas de Guerra — Afinidade Oculta": [
+    "Chute",
+    "Passo Rápido",
+    "Passo do Cão de Caça",
+    "Seppuku",
+    "Imposto Sangrento"
+  ],
+  "Cinzas de Guerra Exclusivas de Escudo": [
+    "Barricada de Escudo",
+    "Escudo Cariano",
+    "Retaliação Cariana",
+    "Retaliação Dourada",
+    "Sem Habilidade"
+  ],
+  "Cinzas de Guerra Exclusivas de Arco": [
+    "Disparo Poderoso",
+    "Disparo Encantado",
+    "Chuva de Flechas",
+    "Disparo Através",
+    "Barragem",
+    "Disparo do Poder Celestial"
+  ],
+  "Cinzas de Guerra Exclusivas de Tocha": [
+    "Chama dos Altos",
+    "Chama de Santa Trina"
+  ],
+  "Cinzas de Guerra Exclusivas de Chicote": [
+    "Golpe de Castiçal",
+    "Dança de Urumi"
+  ]
+}

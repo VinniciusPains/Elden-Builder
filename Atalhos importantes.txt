@@ -1,7 +1,47 @@
-Site do servidor:
 
-http://127.0.0.1:8000/docs
+          |---------------------------------------------------------------------------------------------|
+          |												|
+          |	IP do servidor:										|
+          |	http://127.0.0.1:8000									|
+          |												|
+          |	Executar main.py:									|
+          |	python -m uvicorn main:app --reload							|
+          |												|
+          |	Instalação de extenção:									|
+          |	Pylance											|
+          |												|
+          |	Instalação de dependências no VS code:							|
+          |	python -m pip install fastapi uvicorn pydantic						|
+          |												|
+          |---------------------------------------------------------------------------------------------|
+          |												|
+          |	1 - Proposta:										|
+          |   	API/site para montagem de builds de Elden Ring.						|
+          |												|
+          |	2 - Backend:										|
+          |   	FastAPI para criar, listar, editar, excluir, visualizar e compartilhar builds.		|
+          |												|
+          |	3 - Modelos organizados:								|
+          |   	models.py usando Pydantic para estruturar os dados.					|
+          |												|
+          |	4 - Banco de dados:									|
+          |   	JSONs com os itens do jogo e builds salvas em arquivo.					|
+          |												|
+          |	5 - Frontend:										|
+          |   	index.html com interface funcional.							|
+          |												|
+          |	6 - Recurso extra:									|
+          |   	compartilhamento por link e exportação de print SVG.					|
+          |												|
+          |	7 - Visual caprichado:									|
+          |   	interface temática, organizada e coerente com Elden Ring.				|
+          |												|
+          |	8 - Dados reais:									|
+          |   	armas, armaduras, talismãs, lágrimas, magias e consumíveis.				|
+          |												|
+          |---------------------------------------------------------------------------------------------|
 
-Executar main.py:
 
-python -m uvicorn main:app --reload
+		Frontend → FastAPI → Models/Validações → JSON Local.
+		O usuário mexe na interface, a interface manda os dados para a API, a API valida 
+		com os modelos e salva/consulta tudo em JSON.

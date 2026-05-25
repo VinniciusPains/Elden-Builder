@@ -1,0 +1,582 @@
+{
+  "Feitiços : Buffs": [
+    {
+      "nome": "Armamento Mágico",
+      "efeito": "Envolve a arma da mão direita com magia"
+    },
+    {
+      "nome": "Armamento de Pedrilhante",
+      "efeito": "Encanta a arma com dano mágico baseado em Pedrilhante"
+    },
+    {
+      "nome": "Armamento Congelante",
+      "efeito": "Encanta a arma com o elemento de congelamento (Frostbite)"
+    },
+    {
+      "nome": "Escudo Mágico",
+      "efeito": "Aumenta a negação de danos e estabilidade do escudo da mão esquerda"
+    },
+    {
+      "nome": "Grande Escudo Mágico",
+      "efeito": "Aumenta grandemente as defesas e estabilidade do escudo"
+    },
+    {
+      "nome": "Terra Mágica",
+      "efeito": "Cria uma área no chão que aumenta o poder de ataque mágico de quem estiver dentro"
+    },
+    {
+      "nome": "Invisibilidade",
+      "efeito": "Torna o conjurador quase completamente invisível"
+    },
+    {
+      "nome": "Forma Oculta",
+      "efeito": "Oculta a presença e silencia parcialmente os movimentos do usuário"
+    },
+    {
+      "nome": "Libertação da Lei da Causalidade",
+      "efeito": "Prepara um contra-ataque automático que explode após receber um número de golpes"
+    },
+    {
+      "nome": "Lei da Regressão",
+      "efeito": "Cura todos os status negativos e dissipa quaisquer magias e buffs na área"
+    }
+  ],
+  "Feitiços : Ataque": [
+    {
+      "nome": "Seixo de Pedrilhante",
+      "efeito": "Dispara um pequeno projétil mágico de Pedrilhante"
+    },
+    {
+      "nome": "Fragmento de Pedrilhante",
+      "efeito": "Dispara um fragmento rápido de curto alcance"
+    },
+    {
+      "nome": "Grande Fragmento de Pedrilhante",
+      "efeito": "Dispara um projétil mágico maior e mais potente"
+    },
+    {
+      "nome": "Cometa",
+      "efeito": "Dispara um enorme cometa mágico que perfura inimigos"
+    },
+    {
+      "nome": "Cometa Noturno",
+      "efeito": "Dispara um cometa invisível que os inimigos não tentam esquivar"
+    },
+    {
+      "nome": "Estrelas da Ruína",
+      "efeito": "Dispara doze projéteis mágicos perseguidores"
+    },
+    {
+      "nome": "Arco de Pedrilhante",
+      "efeito": "Cria um arco mágico horizontal que perfura vários alvos"
+    },
+    {
+      "nome": "Chuva Fundadora de Estrelas",
+      "efeito": "Invoca uma chuva torrencial de meteoros mágicos em uma área"
+    },
+    {
+      "nome": "Pedrilhante Rápida",
+      "efeito": "Dispara feixes de magia em rápida sucessão"
+    },
+    {
+      "nome": "Pedrilhante Perfurante",
+      "efeito": "Dispara um feixe que atravessa múltiplos inimigos em linha reta"
+    },
+    {
+      "nome": "Fragmentos de Cristal",
+      "efeito": "Dispara uma saraivada de pequenos estilhaços de cristal"
+    },
+    {
+      "nome": "Torrente de Cristal",
+      "efeito": "Canaliza um feixe contínuo e devastador de estilhaços de cristal"
+    },
+    {
+      "nome": "Liberação de Cristal",
+      "efeito": "Dispara uma chuva de cristais em todas as direções ao redor do conjurador"
+    },
+    {
+      "nome": "Meteoro",
+      "efeito": "Chama pequenos meteoros do céu que caem na área frontal"
+    },
+    {
+      "nome": "Meteoro de Astel",
+      "efeito": "Invoca uma chuva massiva e contínua de meteoros devastadores"
+    },
+    {
+      "nome": "Rocha Arremessada",
+      "efeito": "Arranca três pedras físicas do chão e as arremessa contra o alvo"
+    },
+    {
+      "nome": "Grande Orbe Oracular",
+      "efeito": "Dispara uma bolha mágica gigante que flutua lentamente e explode"
+    },
+    {
+      "nome": "Orbe Oracular",
+      "efeito": "Dispara pequenas bolhas mágicas perseguidoras"
+    },
+    {
+      "nome": "Neblina Glintstone",
+      "efeito": "Cria uma névoa mágica que causa dano contínuo"
+    },
+    {
+      "nome": "Névoa da Donzela Noturna",
+      "efeito": "Gera uma névoa prateada que drena o HP de qualquer um dentro dela"
+    },
+    {
+      "nome": "Lua Negra de Ranni",
+      "efeito": "Dispara uma lua fria que absorve magias inimigas e reduz a resistência mágica"
+    },
+    {
+      "nome": "Lua Cheia de Rennala",
+      "efeito": "Dispara uma lua cheia brilhante que dissipa magias e reduz defesas"
+    },
+    {
+      "nome": "Espada Grande Cariana",
+      "efeito": "Materializa uma espada gigante e faz um corte vertical massivo"
+    },
+    {
+      "nome": "Fatiador Cariano",
+      "efeito": "Conjura uma lâmina mágica para golpes rápidos e sucessivos a curta distância"
+    },
+    {
+      "nome": "Perfurador Cariano",
+      "efeito": "Conjura uma espada longa para uma estocada poderosa que joga inimigos no chão"
+    },
+    {
+      "nome": "Falanxe Cariana",
+      "efeito": "Cria um arco de espadas mágicas sobre a cabeça que atacam automaticamente"
+    },
+    {
+      "nome": "Grande Falanxe Cariana",
+      "efeito": "Cria espadas flutuantes maiores focadas em quebra de postura"
+    },
+    {
+      "nome": "Falanxe da Lâmina Cintilante",
+      "efeito": "Invoca lâminas defensivas que perseguem alvos próximos"
+    },
+    {
+      "nome": "Arco de Loretta",
+      "efeito": "Dispara uma grande flecha mágica usando um arco de tamanho gigante"
+    },
+    {
+      "nome": "Grande Arco de Loretta",
+      "efeito": "Dispara uma flecha mágica ainda maior carregada de poder"
+    },
+    {
+      "nome": "Maestria de Loretta",
+      "efeito": "Dispara quatro flechas mágicas simultâneas com longo alcance"
+    },
+    {
+      "nome": "Martelo de Haima",
+      "efeito": "Cria um martelo gigante que esmaga o chão e causa dano em área"
+    },
+    {
+      "nome": "Canhão de Haima",
+      "efeito": "Dispara um projétil explosivo de longo alcance com grande raio de impacto"
+    },
+    {
+      "nome": "Tiro de Magma",
+      "efeito": "Dispara uma bola de magma que deixa uma poça fervente no chão"
+    },
+    {
+      "nome": "Tempestade de Magma",
+      "efeito": "Cria erupções de magma ao redor do conjurador"
+    },
+    {
+      "nome": "Géiser de Magma",
+      "efeito": "Dispara um projétil que gera um géiser de lava após um curto atraso"
+    },
+    {
+      "nome": "Pecados do Espinheiro",
+      "efeito": "Usa o próprio sangue para invocar espinhos que brotam do solo"
+    },
+    {
+      "nome": "Punição do Espinheiro",
+      "efeito": "Invoca trilhas de espinhos de sangue que perseguem os alvos"
+    },
+    {
+      "nome": "Chama da Morte Explosiva",
+      "efeito": "Ataca com fogo fantasmagórico que explode e se espalha em chamas gélidas"
+    },
+    {
+      "nome": "Chama Fantasmagórica Antiga",
+      "efeito": "Evoca uma onda massiva de fogo fantasmagórico rastejante"
+    },
+    {
+      "nome": "Névoa Fantasmagórica de Fia",
+      "efeito": "Cria uma névoa que acumula o status de morte instantânea (Blight)"
+    },
+    {
+      "nome": "Caveiras Antigas Rancorosas",
+      "efeito": "Invoca uma horda de almas e caveiras perseguidoras"
+    },
+    {
+      "nome": "Rancor Chamativo",
+      "efeito": "Invoca espíritos vingativos que explodem ao tocar o alvo"
+    },
+    {
+      "nome": "Rancor dos Mortos",
+      "efeito": "Dispara espíritos que causam dano contínuo e perseguem o oponente"
+    }
+  ],
+  "Encantamentos : Buffs": [
+    {
+      "nome": "Chama, Conceda-me Força",
+      "efeito": "Aumenta o poder de ataque físico e do tipo fogo"
+    },
+    {
+      "nome": "Voto Dourado",
+      "efeito": "Aumenta o ataque e a negação de dano para o usuário e aliados próximos"
+    },
+    {
+      "nome": "Cura Urgente",
+      "efeito": "Cura uma pequena quantidade de HP de forma muito rápida"
+    },
+    {
+      "nome": "Cura",
+      "efeito": "Restaura HP para o conjurador e aliados próximos"
+    },
+    {
+      "nome": "Grande Cura",
+      "efeito": "Restaura uma quantidade significativa de HP em área"
+    },
+    {
+      "nome": "Senhor da Cura",
+      "efeito": "Restaura uma quantidade massiva de HP na área de efeito"
+    },
+    {
+      "nome": "Bênção da Térvore",
+      "efeito": "Garante uma poderosa regeneração de HP ao longo do tempo"
+    },
+    {
+      "nome": "Bênção da Térvore Menor",
+      "efeito": "Garante uma regeneração contínua de HP em uma área"
+    },
+    {
+      "nome": "Dádiva da Bênção",
+      "efeito": "Garante uma regeneração moderada de HP ao longo do tempo para o grupo"
+    },
+    {
+      "nome": "Fortificação Divina",
+      "efeito": "Aumenta a negação de dano sagrado"
+    },
+    {
+      "nome": "Fortificação Mágica",
+      "efeito": "Aumenta a negação de dano mágico"
+    },
+    {
+      "nome": "Fortificação Flamejante",
+      "efeito": "Aumenta a negação de dano de fogo"
+    },
+    {
+      "nome": "Fortificação Relampejante",
+      "efeito": "Aumenta a negação de dano de raio"
+    },
+    {
+      "nome": "Fortificação Divina do Lorde",
+      "efeito": "Aumenta grandemente a negação de dano sagrado"
+    },
+    {
+      "nome": "Fortificação Mágica do Lorde",
+      "efeito": "Aumenta grandemente a negação de dano mágico"
+    },
+    {
+      "nome": "Fortificação Flamejante do Lorde",
+      "efeito": "Aumenta grandemente a negação de dano de fogo"
+    },
+    {
+      "nome": "Fortificação Relampejante do Lorde",
+      "efeito": "Aumenta grandemente a negação de dano de raio"
+    },
+    {
+      "nome": "Armamento de Ordem",
+      "efeito": "Encanta a arma da mão direita com dano Sagrado"
+    },
+    {
+      "nome": "Armamento Elétrico",
+      "efeito": "Encanta a arma da mão direita com dano de Raio"
+    },
+    {
+      "nome": "Armamento de Chama Sangrenta",
+      "efeito": "Encanta a arma com fogo de sangue, causando acúmulo gradual de sangramento"
+    },
+    {
+      "nome": "Armamento de Chama Negra",
+      "efeito": "Encanta a arma com chamas negras que drenam o HP por um curto período"
+    },
+    {
+      "nome": "Armamento Venenoso",
+      "efeito": "Encanta a arma da mão direita para causar envenenamento"
+    },
+    {
+      "nome": "Vitalidade Bestial",
+      "efeito": "Garante regeneração gradual de HP por um longo período"
+    },
+    {
+      "nome": "Rejeição",
+      "efeito": "Cria uma onda de choque que empurra inimigos sem causar dano"
+    },
+    {
+      "nome": "Ira Dourada",
+      "efeito": "Cria uma forte onda de choque dourada que joga inimigos para trás"
+    },
+    {
+      "nome": "Sombra de Shabriri",
+      "efeito": "Atrai a atenção e a hostilidade dos inimigos com mais facilidade"
+    },
+    {
+      "nome": "Uivo de Shabriri",
+      "efeito": "Grita para aumentar o poder de ataque, mas aumenta o dano recebido e a loucura"
+    },
+    {
+      "nome": "Dá-me Força",
+      "efeito": "Concede bônus de dano de ataque geral"
+    },
+    {
+      "nome": "Cura da Podridão",
+      "efeito": "Alivia e cura o acúmulo de Podridão Escarlate"
+    },
+    {
+      "nome": "Cura do Veneno",
+      "efeito": "Neutraliza o envenenamento e limpa o acúmulo"
+    },
+    {
+      "nome": "Cura da Loucura",
+      "efeito": "Reduz o acúmulo de loucura interna"
+    },
+    {
+      "nome": "Chama, Purifica-me",
+      "efeito": "Cura totalmente o envenenamento e a Podridão Escarlate gastando um pouco de HP"
+    }
+  ],
+  "Encantamentos : Ataque": [
+    {
+      "nome": "Lança Relâmpago",
+      "efeito": "Arremessa uma lança de raio amarelo em alta velocidade"
+    },
+    {
+      "nome": "Lança Relâmpago Ancestral",
+      "efeito": "Arremessa uma poderosa lança de raio vermelho dos dragões antigos"
+    },
+    {
+      "nome": "Golpe Relampejante",
+      "efeito": "Evoca raios sequenciais que atingem o chão em linha reta"
+    },
+    {
+      "nome": "Relâmpago de Fortissax",
+      "efeito": "Golpeia o chão com duas lanças massivas de raio vermelho que explodem"
+    },
+    {
+      "nome": "Lança de Gelo Relampejante",
+      "efeito": "Golpeia de cima para baixo trazendo uma lança congelante de raio"
+    },
+    {
+      "nome": "Glaive Relampejante",
+      "efeito": "Cria uma glaive de raio vermelho e faz um corte giratório no ar"
+    },
+    {
+      "nome": "Golpe de Lansseax",
+      "efeito": "Varre a área frontal com uma enorme lâmina de raio vermelho"
+    },
+    {
+      "nome": "Chama Frenética",
+      "efeito": "Dispara rajadas descontroladas de chamas amarelas de loucura pelos olhos"
+    },
+    {
+      "nome": "Explosão Frenética",
+      "efeito": "Dispara um feixe concentrado de loucura a longa distância"
+    },
+    {
+      "nome": "Rajada Frenética Inescapável",
+      "efeito": "Agarra um oponente humano e incendeia seus olhos com loucura"
+    },
+    {
+      "nome": "Chama Frenética dos Dedos",
+      "efeito": "Libera rajadas de chamas amarelas caóticas em um cone à frente"
+    },
+    {
+      "nome": "Chama do Frenesi",
+      "efeito": "Ataca o solo espalhando chamas da chama da loucura"
+    },
+    {
+      "nome": "Chama Flamejante",
+      "efeito": "Dispara bolas de fogo sequenciais a curta e média distância"
+    },
+    {
+      "nome": "Ó Chama!",
+      "efeito": "Dispara uma violenta labareda instantânea à queima-roupa"
+    },
+    {
+      "nome": "Chama do Deus Caído",
+      "efeito": "Dispara um grande orbe de fogo que flutua e explode criando uma área incendiada"
+    },
+    {
+      "nome": "Chama Negra",
+      "efeito": "Arremessa uma bola de fogo preto que drena o HP do inimigo baseado na vida máxima"
+    },
+    {
+      "nome": "Chama Negra Ritual",
+      "efeito": "Cria um círculo de colunas de chamas negras ao redor do usuário"
+    },
+    {
+      "nome": "Chama Negra do Nobre",
+      "efeito": "Libera uma onda de choque de chamas negras à frente"
+    },
+    {
+      "nome": "Lâmina Negra",
+      "efeito": "Salta e faz um corte que dispara uma onda de energia que reduz o HP máximo do alvo"
+    },
+    {
+      "nome": "Proteção da Lâmina Negra",
+      "efeito": "Ataque sagrado e defensivo canalizado com o poder da Lâmina Negra"
+    },
+    {
+      "nome": "Chama Negra Abrasadora",
+      "efeito": "Dispara uma trilha rastejante de fogo negro pelo chão"
+    },
+    {
+      "nome": "Bola de Fogo",
+      "efeito": "Arremessa uma bola de fogo padrão contra o oponente"
+    },
+    {
+      "nome": "Bola de Fogo Gigante",
+      "efeito": "Arremessa um imenso orbe de fogo dos gigantes que explode violentamente"
+    },
+    {
+      "nome": "Pegue-os nas Chamas",
+      "efeito": "Dispara jatos de fogo contínuos das mãos"
+    },
+    {
+      "nome": "Pecado Mortal Flamejante",
+      "efeito": "Incendeia o próprio corpo, causando dano de fogo contínuo a si e a inimigos próximos"
+    },
+    {
+      "nome": "Chamas do Gigante",
+      "efeito": "Evoca o poder do fogo dos gigantes para uma explosão concentrada"
+    },
+    {
+      "nome": "Chamas, Caiam Sobre Eles",
+      "efeito": "Dispara uma saraivada de bolas de fogo menores de uma só vez"
+    },
+    {
+      "nome": "Queime, Ó Chama!",
+      "efeito": "Faz várias colunas de fogo gigante irromperem aleatoriamente do chão"
+    },
+    {
+      "nome": "Rugido de Greyoll",
+      "efeito": "Emite o rugido do dragão antigo, causando dano e reduzindo o ataque e defesa inimigos"
+    },
+    {
+      "nome": "Garra de Dragão",
+      "efeito": "Materializa uma garra de dragão gigante para esmagar os inimigos de cima"
+    },
+    {
+      "nome": "Mordida de Dragão",
+      "efeito": "Materializa a cabeça de um dragão para desferir uma mordida devastadora"
+    },
+    {
+      "nome": "Fogo de Dragão",
+      "efeito": "Canaliza um sopro contínuo de fogo draconiano"
+    },
+    {
+      "nome": "Gelo de Dragão",
+      "efeito": "Canaliza um sopro contínuo de névoa congelante draconiana"
+    },
+    {
+      "nome": "Podridão de Ekzykes",
+      "efeito": "Sopra uma névoa massiva de Podridão Escarlate vinda de cima"
+    },
+    {
+      "nome": "Sopro Magma",
+      "efeito": "Sopra uma torrente de magma que inunda o chão"
+    },
+    {
+      "nome": "Sopro Theodorix",
+      "efeito": "Sopra uma quantidade massiva e concentrada de magma puro"
+    },
+    {
+      "nome": "Relâmpago de Dragão",
+      "efeito": "Canaliza um sopro imbuído com energia de tempestades de raios"
+    },
+    {
+      "nome": "Relâmpago de Agheel",
+      "efeito": "Salta no ar e sopra fogo draconiano cobrindo uma enorme área"
+    },
+    {
+      "nome": "Névoa Boreal",
+      "efeito": "Salta no ar e dispara um sopro de gelo devastador"
+    },
+    {
+      "nome": "Chama Fantasmagórica Tibial",
+      "efeito": "Invoca o fogo dos mortos através de rituais"
+    },
+    {
+      "nome": "Invocação Tibial",
+      "efeito": "Invoca esqueletos que atacam temporariamente e desaparecem"
+    },
+    {
+      "nome": "Pedra de Gurranq",
+      "efeito": "Arremessa um enorme pedregulho físico rapidamente"
+    },
+    {
+      "nome": "Garra Bestial",
+      "efeito": "Rasga o chão para disparar ondas de choque físicas em leque"
+    },
+    {
+      "nome": "Estilingue Bestial",
+      "efeito": "Dispara uma saraivada rápida de pedras pequenas, ideal para quebrar conjurações"
+    },
+    {
+      "nome": "Rugido Bestial",
+      "efeito": "Dispara um projétil de som sônico em alta velocidade"
+    },
+    {
+      "nome": "Aspectos do Crisol: Chifres",
+      "efeito": "Materializa um chifre no ombro para uma investida que arremessa inimigos no ar"
+    },
+    {
+      "nome": "Aspectos do Crisol: Cauda",
+      "efeito": "Materializa uma cauda escamosa gigante para uma varredura horizontal poderosa"
+    },
+    {
+      "nome": "Aspectos do Crisol: Sopro",
+      "efeito": "Materializa uma garganta flamejante que cospe fogo continuamente enquanto anda"
+    },
+    {
+      "nome": "Disco de Luz",
+      "efeito": "Dispara um anel de luz dourada que vai e volta como um bumerangue"
+    },
+    {
+      "nome": "Disco Triplo de Luz",
+      "efeito": "Dispara três discos de luz dourada simultâneos que retornam"
+    },
+    {
+      "nome": "Anéis de Luz de Radagon",
+      "efeito": "Gera uma enorme onda expansiva de anéis de luz dourados"
+    },
+    {
+      "nome": "Lança da Ordem",
+      "efeito": "Dispara uma lança perfurante de energia dourada"
+    },
+    {
+      "nome": "Lei da Causalidade",
+      "efeito": "Ataque de retaliação mágica contra agressores próximos"
+    },
+    {
+      "nome": "Estrelas Anciãs",
+      "efeito": "Cria um imenso orbe dourado que dispara centenas de estrelas perseguidoras"
+    },
+    {
+      "nome": "Árvores Douradas",
+      "efeito": "Invoca raízes douradas ofensivas a partir do solo"
+    },
+    {
+      "nome": "Lança Sagrada de Wrath",
+      "efeito": "Conjura uma lança de pura energia divina e causa explosão de área"
+    },
+    {
+      "nome": "Lança de Luz",
+      "efeito": "Arremessa um feixe perfurante de luz dourada concentrada"
+    }
+  ]
+}

@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elden Builder | Planejador de Builds das Terras Intermédias</title>
+    <style>
+        :root {
+            --gold: #d7b86e;
+            --gold-soft: rgba(215, 184, 110, 0.18);
+            --gold-strong: #f0d28c;
+            --bg: #090908;
+            --bg-2: #11100e;
+            --panel: rgba(17, 16, 14, 0.92);
+            --panel-2: rgba(23, 20, 17, 0.92);
+            --card: rgba(21, 20, 18, 0.95);
+            --border: rgba(215, 184, 110, 0.20);
+            --border-strong: rgba(215, 184, 110, 0.50);
+            --text: #e9e1d2;
+            --text-soft: #b9b0a1;
+            --danger: #a62525;
+            --success: #1e8f50;
+            --shadow: 0 18px 40px rgba(0,0,0,0.45);
+        }
+
+        * { box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            color: var(--text);
+            font-family: 'Garamond', 'Georgia', serif;
+            background:
+                radial-gradient(circle at top left, rgba(215, 184, 110, 0.12), transparent 26%),
+                radial-gradient(circle at top right, rgba(215, 184, 110, 0.07), transparent 24%),
+                radial-gradient(circle at bottom center, rgba(67, 55, 28, 0.28), transparent 32%),
+                linear-gradient(180deg, rgba(6,6,6,0.92), rgba(8,8,8,0.96)),
+                linear-gradient(135deg, #0b0b0a 0%, #14110d 48%, #090908 100%);
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before,
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        body::before {
+            background:
+                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px),
+                linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 64px 64px;
+            opacity: 0.08;
+        }
+
+        body::after {
+            background: radial-gradient(circle at center, transparent 55%, rgba(0,0,0,0.55) 100%);
+        }
+
+        .page-shell {
+            position: relative;
+            z-index: 1;
+            padding: 24px;
+        }
+
+        .topbar {
+            max-width: 1600px;
+            margin: 0 auto 18px auto;
+            padding: 18px 22px;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            background: linear-gradient(180deg, rgba(26,22,18,0.92), rgba(12,11,10,0.92));
+            box-shadow: var(--shadow);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .brand-wrap h1 {
+            margin: 0;
+            color: var(--gold-strong);
+            font-weight: normal;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: clamp(1.7rem, 2.2vw, 2.5rem);
+        }
+
+        .brand-wrap p {
+            margin: 8px 0 0;
+            color: var(--text-soft);
+            max-width: 900px;
+            line-height: 1.5;
+        }
+
+        .topbar-badges {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .badge {
+            padding: 8px 14px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            background: rgba(215, 184, 110, 0.08);
+            color: var(--gold-strong);
+            font-size: 0.85rem;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: minmax(420px, 500px) minmax(0, 1fr);
+            gap: 24px;
+            align-items: start;
+        }
+
+        .panel,
+        .hero-banner,
+        .build-card,
+        .empty-state,
+        .modal-content {
+            box-shadow: var(--shadow);
+        }
+
+        .panel {
+            position: sticky;
+            top: 14px;
+            max-height: calc(100vh - 28px);
+            overflow-y: auto;
+            border-radius: 22px;
+            padding: 22px;
+            border: 1px solid var(--border);
+            background: linear-gradient(180deg, rgba(18,17,15,0.98), rgba(10,10,9,0.97));
+            backdrop-filter: blur(5px);
+        }
+
+        .panel::-webkit-scrollbar,
+        .modal-content::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .panel::-webkit-scrollbar-thumb,
+        .modal-content::-webkit-scrollbar-thumb {
+            background: rgba(215, 184, 110, 0.35);
+            border-radius: 999px;
+        }
+
+        .form-hero {
+            margin-bottom: 18px;
+            padding: 18px;
+            border-radius: 18px;
+            border: 1px solid var(--border);
+            background:
+                radial-gradient(circle at top right, rgba(215,184,110,0.12), transparent 32%),
+                linear-gradient(180deg, rgba(32,26,20,0.88), rgba(16,14,12,0.90));
+        }
+
+        .crest {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            background: rgba(215,184,110,0.08);
+            color: var(--gold-strong);
+            font-size: 0.82rem;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .form-hero h2 {
+            margin: 0;
+            color: var(--gold-strong);
+            font-weight: normal;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-align: center;
+            font-size: 1.65rem;
+        }
+
+        .form-hero p {
+            margin: 10px 0 0;
+            color: var(--text-soft);
+            text-align: center;
+            line-height: 1.5;
+            font-size: 0.95rem;
+        }
+
+        .section-block {
+            margin-top: 16px;
+            padding: 16px;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.04);
+            background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.08));
+        }
+
+        h3 {
+            margin: 0 0 10px 0;
+            color: var(--gold-strong);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 8px;
+            font-size: 0.90rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: normal;
+        }
+
+        h4, h5 {
+            font-weight: normal;
+            letter-spacing: 1px;
+            margin: 5px 0;
+        }
+
+        label.field-label {
+            display: block;
+            font-size: 0.72rem;
+            color: var(--gold-strong);
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 11px 12px;
+            border-radius: 12px;
+            border: 1px solid rgba(215, 184, 110, 0.16);
+            background: rgba(4,4,4,0.72);
+            color: var(--text);
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            transition: 0.22s ease;
+        }
+
+        textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--border-strong);
+            box-shadow: 0 0 0 3px rgba(215,184,110,0.10);
+            transform: translateY(-1px);
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .atrib-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(28, 26, 23, 0.92);
+            padding: 7px 12px;
+            margin-bottom: 6px;
+            border-radius: 12px;
+            font-size: 0.84rem;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .atrib-controls {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-atrib,
+        .btn-action,
+        .btn-save,
+        .btn-secondary,
+        .btn-danger,
+        .btn-success,
+        .btn-outline,
+        .btn-print {
+            border-radius: 12px;
+            cursor: pointer;
+            font-family: inherit;
+            transition: 0.22s ease;
+        }
+
+        .btn-atrib {
+            background: linear-gradient(180deg, var(--gold-strong), var(--gold));
+            border: none;
+            min-width: 28px;
+            height: 28px;
+            font-weight: bold;
+            color: #16120d;
+            box-shadow: 0 5px 14px rgba(215, 184, 110, 0.18);
+        }
+
+        .btn-atrib:hover,
+        .btn-save:hover,
+        .btn-action:hover,
+        .btn-secondary:hover,
+        .btn-danger:hover,
+        .btn-success:hover,
+        .btn-outline:hover,
+        .btn-print:hover {
+            transform: translateY(-1px);
+            filter: brightness(1.06);
+        }
+
+        .btn-action {
+            background: rgba(215,184,110,0.08);
+            border: 1px solid var(--border);
+            color: var(--gold-strong);
+            padding: 5px 10px;
+            font-size: 0.82rem;
+        }
+
+        .btn-save,
+        .btn-secondary,
+        .btn-danger,
+        .btn-success,
+        .btn-outline,
+        .btn-print {
+            width: 100%;
+            padding: 13px 16px;
+            border: 1px solid transparent;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .btn-save {
+            margin-top: 14px;
+            background: linear-gradient(180deg, var(--gold-strong), var(--gold));
+            color: #17120d;
+            font-weight: bold;
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.04);
+            border-color: rgba(255,255,255,0.09);
+            color: var(--text-soft);
+            margin-top: 8px;
+        }
+
+        .btn-success { background: linear-gradient(180deg, #27a35d, var(--success)); color: white; }
+        .btn-danger { background: linear-gradient(180deg, #bb2a2a, var(--danger)); color: white; }
+        .btn-outline { background: transparent; color: var(--gold-strong); border-color: var(--border-strong); }
+        .btn-print { background: linear-gradient(180deg, #413015, #261b0d); color: var(--gold-strong); border-color: var(--border-strong); }
+
+        .dynamic-item {
+            background: rgba(7,7,7,0.88);
+            padding: 10px;
+            border-radius: 14px;
+            margin-bottom: 8px;
+            border: 1px solid rgba(255,255,255,0.05);
+            position: relative;
+        }
+
+        .btn-remove {
+            background: var(--danger);
+            color: white;
+            border: none;
+            padding: 4px 8px;
+            cursor: pointer;
+            border-radius: 10px;
+            font-size: 0.75em;
+            float: right;
+            margin-top: -2px;
+        }
+
+        .main-stage {
+            min-width: 0;
+        }
+
+        .hero-banner {
+            border-radius: 22px;
+            padding: 24px;
+            border: 1px solid var(--border);
+            background:
+                radial-gradient(circle at top right, rgba(215,184,110,0.15), transparent 24%),
+                radial-gradient(circle at bottom left, rgba(215,184,110,0.08), transparent 28%),
+                linear-gradient(145deg, rgba(22,19,16,0.96), rgba(12,11,10,0.95));
+            margin-bottom: 18px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .hero-banner::after {
+            content: "";
+            position: absolute;
+            right: -70px;
+            top: -70px;
+            width: 210px;
+            height: 210px;
+            border-radius: 50%;
+            border: 1px solid rgba(215,184,110,0.12);
+            box-shadow: inset 0 0 0 22px rgba(215,184,110,0.03), inset 0 0 0 46px rgba(215,184,110,0.02);
+            pointer-events: none;
+        }
+
+        .hero-banner h2 {
+            margin: 0;
+            color: var(--gold-strong);
+            font-weight: normal;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 1.65rem;
+        }
+
+        .hero-banner p {
+            margin: 10px 0 18px;
+            color: var(--text-soft);
+            max-width: 860px;
+            line-height: 1.55;
+        }
+
+        .hero-metrics {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .metric-box {
+            min-width: 140px;
+            padding: 14px 16px;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.05);
+            background: rgba(255,255,255,0.03);
+        }
+
+        .metric-box strong {
+            display: block;
+            color: var(--gold-strong);
+            font-size: 1.25rem;
+            font-weight: normal;
+        }
+
+        .metric-box span {
+            font-size: 0.78rem;
+            color: var(--text-soft);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .builds-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        .build-card {
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            padding: 18px;
+            background:
+                linear-gradient(180deg, rgba(24,21,18,0.98), rgba(15,13,11,0.96));
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            gap: 18px;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .build-card::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg, var(--gold-strong), rgba(215,184,110,0.15));
+        }
+
+        .build-card h2 {
+            margin: 0 0 6px;
+            color: var(--gold-strong);
+            font-weight: normal;
+            letter-spacing: 1.5px;
+            cursor: pointer;
+        }
+
+        .build-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 10px 0;
+        }
+
+        .mini-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(215,184,110,0.16);
+            background: rgba(215,184,110,0.06);
+            color: var(--text);
+            font-size: 0.78rem;
+        }
+
+        .build-desc {
+            color: var(--text-soft);
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        .build-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .build-actions button {
+            width: auto;
+            min-width: 132px;
+            padding: 11px 14px;
+        }
+
+        .empty-state {
+            border-radius: 20px;
+            padding: 36px 24px;
+            text-align: center;
+            border: 1px dashed rgba(215,184,110,0.30);
+            background: rgba(255,255,255,0.02);
+        }
+
+        .empty-state h3 {
+            display: block;
+            border: none;
+            padding: 0;
+            margin-bottom: 10px;
+            font-size: 1.05rem;
+        }
+
+        .empty-state p {
+            color: var(--text-soft);
+            max-width: 540px;
+            margin: 0 auto;
+            line-height: 1.55;
+        }
+
+        #modal-view {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.88);
+            backdrop-filter: blur(6px);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            padding: 18px;
+        }
+
+        .modal-content {
+            width: min(980px, 100%);
+            max-height: 92vh;
+            overflow-y: auto;
+            border-radius: 24px;
+            padding: 28px;
+            border: 1px solid var(--border-strong);
+            background:
+                radial-gradient(circle at top right, rgba(215,184,110,0.12), transparent 24%),
+                linear-gradient(180deg, rgba(20,18,15,0.98), rgba(11,11,10,0.98));
+        }
+
+        .modal-topline {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+
+        .modal-topline .crest {
+            margin-bottom: 0;
+        }
+
+        .modal-title {
+            color: var(--gold-strong);
+            border-bottom: 1px solid var(--border-strong);
+            padding-bottom: 10px;
+            font-weight: normal;
+            margin: 0 0 8px;
+            letter-spacing: 1.5px;
+        }
+
+        .modal-description {
+            color: var(--text-soft);
+            line-height: 1.55;
+            margin-bottom: 18px;
+        }
+
+        .view-section {
+            background: rgba(255,255,255,0.025);
+            padding: 16px;
+            border-radius: 18px;
+            margin-bottom: 12px;
+            border: 1px solid rgba(255,255,255,0.05);
+            border-left: 3px solid var(--gold);
+        }
+
+        .view-section h4 {
+            color: var(--gold-strong);
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(215,184,110,0.07);
+            padding: 6px 10px;
+            border-radius: 999px;
+            margin: 3px;
+            font-size: 0.82rem;
+            border: 1px solid rgba(215,184,110,0.20);
+            color: var(--text);
+        }
+
+        .action-grid-2,
+        .action-grid-3 {
+            display: grid;
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .action-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .action-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+        .helper-text {
+            color: var(--text-soft);
+            font-size: 0.82rem;
+            line-height: 1.45;
+            margin-top: 8px;
+        }
+
+        .modal-memory-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+            margin: 16px 0 18px;
+        }
+
+        .modal-memory-card {
+            border-radius: 16px;
+            border: 1px solid rgba(215,184,110,0.16);
+            background: rgba(215,184,110,0.055);
+            padding: 12px;
+        }
+
+        .modal-memory-card strong {
+            display: block;
+            color: var(--gold-strong);
+            font-size: 1.15rem;
+            font-weight: normal;
+            margin-bottom: 3px;
+        }
+
+        .modal-memory-card span {
+            color: var(--text-soft);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .view-item {
+            border: 1px solid rgba(255,255,255,0.055);
+            background: rgba(8,8,8,0.62);
+            border-radius: 14px;
+            padding: 10px 12px;
+            margin-bottom: 8px;
+        }
+
+        .view-item strong {
+            display: block;
+            color: var(--text);
+            font-weight: normal;
+            margin-bottom: 4px;
+        }
+
+        .view-item small {
+            color: var(--gold-strong);
+            letter-spacing: 0.4px;
+        }
+
+        .view-kicker {
+            color: var(--text-soft);
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin-bottom: 8px;
+        }
+
+
+
+        .rune-divider {
+            height: 1px;
+            width: 100%;
+            margin: 18px 0;
+            background: linear-gradient(90deg, transparent, rgba(215,184,110,0.45), transparent);
+            position: relative;
+        }
+
+        .rune-divider::after {
+            content: "✦";
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            color: var(--gold-strong);
+            background: rgba(15,13,11,0.98);
+            padding: 0 12px;
+            font-size: 0.78rem;
+        }
+
+        .quick-summary {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .summary-pill {
+            padding: 10px 12px;
+            border-radius: 14px;
+            border: 1px solid rgba(215,184,110,0.14);
+            background: rgba(215,184,110,0.055);
+            color: var(--text-soft);
+            font-size: 0.82rem;
+            line-height: 1.35;
+        }
+
+        .summary-pill strong {
+            display: block;
+            color: var(--gold-strong);
+            font-size: 1rem;
+            font-weight: normal;
+            margin-bottom: 2px;
+        }
+
+        .library-tools {
+            display: grid;
+            grid-template-columns: minmax(220px, 1fr) 210px;
+            gap: 12px;
+            margin-top: 16px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .library-tools input,
+        .library-tools select {
+            margin-bottom: 0;
+        }
+
+        .build-card {
+            transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+        }
+
+        .build-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--border-strong);
+            box-shadow: 0 22px 48px rgba(0,0,0,0.58), 0 0 24px rgba(215,184,110,0.06);
+        }
+
+        .build-id-ribbon {
+            position: absolute;
+            right: 16px;
+            top: 14px;
+            color: rgba(215,184,110,0.35);
+            letter-spacing: 2px;
+            font-size: 0.72rem;
+            text-transform: uppercase;
+        }
+
+        .form-status-line {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 12px;
+            padding: 10px 12px;
+            border-radius: 14px;
+            border: 1px solid rgba(215,184,110,0.14);
+            background: rgba(0,0,0,0.18);
+            color: var(--text-soft);
+            font-size: 0.82rem;
+        }
+
+        .form-status-line span:last-child {
+            color: var(--gold-strong);
+        }
+
+        .btn-save:focus-visible,
+        .btn-secondary:focus-visible,
+        .btn-danger:focus-visible,
+        .btn-success:focus-visible,
+        .btn-outline:focus-visible,
+        .btn-print:focus-visible,
+        .btn-action:focus-visible,
+        .btn-atrib:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible,
+        select:focus-visible {
+            outline: 2px solid rgba(240,210,140,0.75);
+            outline-offset: 2px;
+        }
+
+        @media (max-width: 1180px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .panel {
+                position: static;
+                max-height: none;
+            }
+        }
+
+        @media (max-width: 860px) {
+            .page-shell { padding: 14px; }
+            .grid-2,
+            .action-grid-2,
+            .action-grid-3,
+            .library-tools,
+            .build-card {
+                grid-template-columns: 1fr;
+            }
+            .build-actions { justify-content: stretch; }
+            .build-actions button { width: 100%; }
+            .hero-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .topbar { padding: 16px; }
+        }
+
+        @media (max-width: 560px) {
+            .hero-metrics { grid-template-columns: 1fr; }
+            .metric-box { min-width: 0; }
+            .quick-summary { grid-template-columns: 1fr; }
+            .panel, .hero-banner, .build-card, .modal-content { border-radius: 18px; }
+        }
+    </style>
+</head>
+<body>
+<div class="page-shell">
+    <header class="topbar">
+        <div class="brand-wrap">
+            <h1>Elden Builder</h1>
+            <p>Monte, ajuste, salve, compartilhe e exporte suas builds de Elden Ring em um grimório visual mais digno das Terras Intermédias.</p>
+        </div>
+        <div class="topbar-badges">
+            <span class="badge">FastAPI</span>
+            <span class="badge">Build Planner</span>
+            <span class="badge">Elden Ring Base Game</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="panel">
+            <div class="form-hero">
+                <div class="crest">✦ Mesa da Graça</div>
+                <h2 id="form-title">Forjar Build</h2>
+                <p>Defina os atributos, selecione armas, armaduras, talismãs, magias e consumíveis para registrar uma memória completa do seu Maculado.</p>
+                <div class="quick-summary">
+                    <div class="summary-pill"><strong id="status-nivel-form">Nível 1</strong>Calculado pelos atributos</div>
+                    <div class="summary-pill"><strong id="status-modo-form">Nova build</strong>Modo atual</div>
+                </div>
+            </div>
+
+            <section class="section-block">
+                <h3>Título e Memórias</h3>
+                <label class="field-label" for="titulo">Nome da build</label>
+                <input type="text" id="titulo" placeholder="Ex.: Samurrai Sangrento de Caelid">
+                <label class="field-label" for="descricao">Descrição / Estratégia</label>
+                <textarea id="descricao" placeholder="Explique a proposta da build, estilo de combate, sinergia de atributos, armas e talismãs..."></textarea>
+            </section>
+
+            <div class="rune-divider"></div>
+
+            <section class="section-block">
+                <h3>Atributos <span id="display-nivel" style="font-size:0.9em; color:var(--text-soft);">Nível: 1</span></h3>
+                <div id="atrib-inputs"></div>
+            </section>
+
+            <section class="section-block">
+                <h3>Mão Direita (Arma / Escudo) <button class="btn-action" onclick="addArma('dir')">+ Adicionar</button></h3>
+                <div id="container-mao-dir"></div>
+            </section>
+
+            <section class="section-block">
+                <h3>Mão Esquerda (Arma / Escudo) <button class="btn-action" onclick="addArma('esq')">+ Adicionar</button></h3>
+                <div id="container-mao-esq"></div>
+            </section>
+
+            <section class="section-block">
+                <h3>Armadura</h3>
+                <div class="grid-2">
+                    <div><label class="field-label">Elmo</label><select id="cabeca"></select></div>
+                    <div><label class="field-label">Armadura</label><select id="peito"></select></div>
+                    <div><label class="field-label">Manoplas</label><select id="maos"></select></div>
+                    <div><label class="field-label">Grevas</label><select id="pernas"></select></div>
+                </div>
+            </section>
+
+            <section class="section-block">
+                <h3>Talismãs (Máx 4) <button class="btn-action" onclick="addTalisma()">+ Adicionar</button></h3>
+                <div id="container-talismas"></div>
+            </section>
+
+            <section class="section-block">
+                <h3>Elixir Magnífico</h3>
+                <div class="grid-2">
+                    <div><label class="field-label">Lágrima Cristalina 1</label><select id="elixir1"></select></div>
+                    <div><label class="field-label">Lágrima Cristalina 2</label><select id="elixir2"></select></div>
+                </div>
+            </section>
+
+            <section class="section-block">
+                <h3>Feitiços e Encantamentos (Máx 12 Slots) <button class="btn-action" onclick="addMagia()">+ Adicionar</button></h3>
+                <div id="container-magias"></div>
+            </section>
+
+            <section class="section-block">
+                <h3>Itens Consumíveis (Máx 10) <button class="btn-action" onclick="addConsumivel()">+ Adicionar</button></h3>
+                <div id="container-consumiveis"></div>
+            </section>
+
+            <div class="form-status-line"><span>Estado da memória</span><span id="status-salvamento">Pronta para forjar</span></div>
+            <button class="btn-save" onclick="salvarBuild()">Gravar na Graça</button>
+            <button id="btn-cancelar" class="btn-secondary" style="display:none;" onclick="resetarForm()">Cancelar alteração</button>
+            <p class="helper-text">Dica: depois de salvar, você pode abrir, editar, compartilhar por link ou exportar a build em SVG.</p>
+        </aside>
+
+        <main class="main-stage">
+            <section class="hero-banner">
+                <div class="crest">✦ Arquivo dos Maculados</div>
+                <h2>Biblioteca das Builds Forjadas</h2>
+                <p>Suas builds ficam registradas abaixo com acesso rápido para visualização, edição, compartilhamento por link e exportação.</p>
+                <div class="hero-metrics">
+                    <div class="metric-box"><strong id="build-counter">0</strong><span>Builds registradas</span></div>
+                    <div class="metric-box"><strong id="build-visiveis-counter">0</strong><span>Exibidas agora</span></div>
+                    <div class="metric-box"><strong>12</strong><span>Slots de magia máximos</span></div>
+                    <div class="metric-box"><strong>713</strong><span>Nível máximo permitido</span></div>
+                </div>
+                <div class="library-tools">
+                    <input type="search" id="busca-builds" placeholder="Buscar build por título, descrição, arma ou talismã..." oninput="renderizarListaBuilds()">
+                    <select id="ordenar-builds" onchange="renderizarListaBuilds()">
+                        <option value="recentes">Mais recentes primeiro</option>
+                        <option value="antigas">Mais antigas primeiro</option>
+                        <option value="nome">Nome A-Z</option>
+                        <option value="nivel_desc">Maior nível</option>
+                        <option value="nivel_asc">Menor nível</option>
+                    </select>
+                </div>
+            </section>
+
+            <section id="lista-builds" class="builds-grid"></section>
+        </main>
+    </div>
+</div>
+
+<div id="modal-view" onclick="fecharModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <div class="modal-topline">
+            <div class="crest">✦ Leitura da Memória</div>
+        </div>
+        <h1 id="view-titulo" class="modal-title"></h1>
+        <p id="view-descricao" class="modal-description"></p>
+
+        <div class="modal-memory-grid">
+            <div class="modal-memory-card"><strong id="view-meta-id">#0</strong><span>ID da memória</span></div>
+            <div class="modal-memory-card"><strong id="view-meta-nivel">0</strong><span>Nível</span></div>
+            <div class="modal-memory-card"><strong id="view-meta-armas">0</strong><span>Armamentos</span></div>
+            <div class="modal-memory-card"><strong id="view-meta-slots">0</strong><span>Slots usados</span></div>
+        </div>
+
+        <div class="grid-2">
+            <div class="view-section">
+                <div class="view-kicker">Ficha do Maculado</div>
+                <h4>Atributos</h4>
+                <div id="view-stats"></div>
+            </div>
+            <div class="view-section">
+                <div class="view-kicker">Equipamento defensivo</div>
+                <h4>Peças de Armadura</h4>
+                <div id="view-armadura"></div>
+            </div>
+        </div>
+
+        <div class="view-section">
+            <div class="view-kicker">Equipamento ofensivo e utilitário</div>
+            <h4>Armamentos Equipados</h4>
+            <div class="grid-2">
+                <div><h5>Mão Direita</h5><div id="view-mao-dir"></div></div>
+                <div><h5>Mão Esquerda</h5><div id="view-mao-esq"></div></div>
+            </div>
+        </div>
+
+        <div class="view-section">
+            <div class="view-kicker">Bônus e frasco</div>
+            <h4>Talismãs e Elixir</h4>
+            <div id="view-talismas-elixir"></div>
+        </div>
+
+        <div class="view-section">
+            <div class="view-kicker">Memória mágica</div>
+            <h4>Feitiços e Encantamentos</h4>
+            <div id="view-magias"></div>
+        </div>
+
+        <div class="view-section">
+            <div class="view-kicker">Itens rápidos</div>
+            <h4>Consumíveis Equipados</h4>
+            <div id="view-consumiveis"></div>
+        </div>
+
+        <div class="action-grid-2">
+            <button id="btn-copiar-link-modal" class="btn-success">Copiar link da build</button>
+            <button id="btn-abrir-link-modal" class="btn-outline">Abrir página compartilhável</button>
+        </div>
+        <div class="action-grid-2">
+            <button id="btn-exportar-print-modal" class="btn-print">Baixar print da build</button>
+            <button class="btn-save" onclick="fecharModal()">Retornar</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    let atributos = { Vigor: 10, Mente: 10, Tenacidade: 10, Forca: 10, Destreza: 10, Inteligencia: 10, Fe: 10, Arcano: 10 };
+    let editandoID = null;
+    let cacheBuilds = [];
+
+    let DB = { armas: {}, escudos: {}, cinzas: [], armaduras: { "Cabeça": [], "Peito": [], "Mãos": [], "Pernas": [] }, talismas: [], lagrimas: [], consumiveis: [], magias: [] };
+
+    function textoSeguro(valor) {
+        if (valor === null || valor === undefined) return null;
+        if (typeof valor === 'string') {
+            const limpo = valor.trim();
+            if (!limpo || limpo === '[object Object]') return null;
+            return limpo;
+        }
+        if (typeof valor === 'number' || typeof valor === 'boolean') return String(valor);
+        return null;
+    }
+
+    function compararPtBr(a, b) {
+        const nomeA = typeof a === 'string' ? a : (a?.nome || '');
+        const nomeB = typeof b === 'string' ? b : (b?.nome || '');
+        return nomeA.localeCompare(nomeB, 'pt-BR', { sensitivity: 'base', numeric: true });
+    }
+
+    function ordenarListaItens(lista) {
+        return [...lista].sort(compararPtBr);
+    }
+
+    function resolverNomeItem(item) {
+        if (!item) return null;
+        const direto = textoSeguro(item);
+        if (direto) return direto;
+
+        if (typeof item === 'object' && !Array.isArray(item)) {
+            const possiveisChaves = ['nome', 'item', 'titulo', 'arma', 'escudo', 'cinza', 'cinza_de_guerra', 'elmo', 'cabeca', 'cabeça', 'peitoral', 'peito', 'armadura', 'manopla', 'manoplas', 'luvas', 'greva', 'grevas', 'pernas'];
+            for (const chave of possiveisChaves) {
+                const valor = textoSeguro(item[chave]);
+                if (valor) return valor;
+            }
+        }
+
+        return null;
+    }
+
+    function normalizarParaLista(objetoBruto) {
+        const nomes = [];
+
+        const visitar = (valor) => {
+            if (!valor) return;
+
+            const nomeDireto = resolverNomeItem(valor);
+            if (nomeDireto) {
+                nomes.push(nomeDireto);
+                return;
+            }
+
+            if (Array.isArray(valor)) {
+                valor.forEach(visitar);
+                return;
+            }
+
+            if (typeof valor === 'object') {
+                Object.values(valor).forEach(visitar);
+            }
+        };
+
+        visitar(objetoBruto);
+
+        const unicos = [...new Set(nomes.filter(n => n && n !== '[object Object]'))];
+        return ordenarListaItens(unicos.map(nome => ({ nome })));
+    }
+
+
+    function ordenarBancoPorCategoria(banco) {
+        const ordenado = {};
+        Object.keys(banco || {}).sort((a, b) => a.localeCompare(b, 'pt-BR', { sensitivity: 'base' })).forEach(categoria => {
+            const lista = Array.isArray(banco[categoria]) ? banco[categoria] : [];
+            ordenado[categoria] = [...lista].sort((a, b) => (a?.nome || '').localeCompare((b?.nome || ''), 'pt-BR', { sensitivity: 'base', numeric: true }));
+        });
+        return ordenado;
+    }
+
+    async function inicializarBancoDados() {
+        try {
+            const endpoints = {
+                armas: '/api/data/armas',
+                escudos: '/api/data/escudos',
+                cinzas: '/api/data/cinzas',
+                armaduras1: '/api/data/armaduras_parte1',
+                armaduras2: '/api/data/armaduras_parte2',
+                talismas: '/api/data/talismas',
+                lagrimas: '/api/data/lagrimas',
+                consumiveis: '/api/data/consumiveis',
+                magias: '/api/data/magias'
+            };
+
+            let responses = {};
+            for (let chave in endpoints) {
+                const res = await fetch(endpoints[chave]);
+                if(res.ok) responses[chave] = await res.json();
+            }
+
+            DB.armas = ordenarBancoPorCategoria(responses.armas || {});
+            DB.escudos = ordenarBancoPorCategoria(responses.escudos || {});
+            DB.cinzas = normalizarParaLista(responses.cinzas);
+
+            const adicionarArmaduraNoBanco = (destino, nome) => {
+                if (!destino || !nome || !DB.armaduras[destino]) return;
+                DB.armaduras[destino].push({ nome: nome });
+            };
+
+            const processarPecasDeConjunto = (pecas) => {
+                if (!pecas || typeof pecas !== 'object') return;
+
+                adicionarArmaduraNoBanco("Cabeça", pecas["cabeça"] || pecas["cabeca"] || pecas["cabeha"] || pecas["elmo"] || pecas["capacete"] || pecas["capuz"]);
+                adicionarArmaduraNoBanco("Peito", pecas["peitoral"] || pecas["peito"] || pecas["armadura"] || pecas["corpo"] || pecas["veste"] || pecas["vestes"] || pecas["robe"]);
+                adicionarArmaduraNoBanco("Mãos", pecas["luvas"] || pecas["mãos"] || pecas["maos"] || pecas["manoplas"] || pecas["braçadeiras"] || pecas["bracadeiras"]);
+                adicionarArmaduraNoBanco("Pernas", pecas["pernas"] || pecas["grevas"] || pecas["botas"] || pecas["calças"] || pecas["calcas"] || pecas["saia"]);
+            };
+
+            const mapearTipoArmaduraUnica = (tipo) => {
+                if (!tipo) return null;
+                const t = tipo.toLowerCase();
+
+                if (t.includes("elmo") || t.includes("capacete") || t.includes("cabeça") || t.includes("cabeca") || t.includes("máscara") || t.includes("mascara") || t.includes("coroa") || t.includes("capuz")) return "Cabeça";
+                if (t.includes("peitoral") || t.includes("peito") || t.includes("armadura") || t.includes("corpo") || t.includes("veste") || t.includes("robe") || t.includes("túnica") || t.includes("tunica")) return "Peito";
+                if (t.includes("luva") || t.includes("mão") || t.includes("mao") || t.includes("manopla") || t.includes("braçadeira") || t.includes("bracadeira")) return "Mãos";
+                if (t.includes("perna") || t.includes("greva") || t.includes("bota") || t.includes("calça") || t.includes("calca") || t.includes("saia")) return "Pernas";
+                return null;
+            };
+
+            const processarCategoriasArmadura = (origem) => {
+                if (!origem) return;
+                const categorias = Array.isArray(origem) ? { "Lista": origem } : origem;
+
+                for (let categoria in categorias) {
+                    const itens = Array.isArray(categorias[categoria]) ? categorias[categoria] : Object.values(categorias[categoria] || {});
+                    itens.forEach(item => {
+                        if (!item) return;
+                        if (item.pecas) {
+                            processarPecasDeConjunto(item.pecas);
+                            return;
+                        }
+                        if (item.nome && item.tipo) {
+                            const destino = mapearTipoArmaduraUnica(item.tipo);
+                            adicionarArmaduraNoBanco(destino, item.nome);
+                            return;
+                        }
+                        const destinoPorCategoria = mapearTipoArmaduraUnica(categoria);
+                        const nomeFallback = resolverNomeItem(item);
+                        adicionarArmaduraNoBanco(destinoPorCategoria, nomeFallback);
+                    });
+                }
+            };
+
+            processarCategoriasArmadura(responses.armaduras1);
+            processarCategoriasArmadura(responses.armaduras2);
+
+            DB.talismas = normalizarParaLista(responses.talismas);
+            DB.lagrimas = normalizarParaLista(responses.lagrimas);
+            DB.consumiveis = normalizarParaLista(responses.consumiveis);
+            DB.magias = normalizarParaLista(responses.magias);
+
+            povoarSelectEstatico('cabeca', DB.armaduras["Cabeça"]);
+            povoarSelectEstatico('peito', DB.armaduras["Peito"]);
+            povoarSelectEstatico('maos', DB.armaduras["Mãos"]);
+            povoarSelectEstatico('pernas', DB.armaduras["Pernas"]);
+
+            const htmlLagrimas = '<option value="Nenhum">Nenhum</option>' + DB.lagrimas.map(l => `<option value="${l.nome}">${l.nome}</option>`).join('');
+            document.getElementById('elixir1').innerHTML = htmlLagrimas;
+            document.getElementById('elixir2').innerHTML = htmlLagrimas;
+
+            carregarBuilds();
+        } catch (e) {
+            console.error("Erro ao sincronizar dados da Graça: ", e);
+        }
+    }
+
+    function povoarSelectEstatico(idElemento, lista) {
+        const select = document.getElementById(idElemento);
+        if(!select || !lista) return;
+        let nomesUnicos = [...new Set(lista.map(i => i.nome).filter(nome => nome && nome !== '[object Object]'))].sort((a, b) => a.localeCompare(b, 'pt-BR', { sensitivity: 'base', numeric: true }));
+        select.innerHTML = '<option value="Nenhum">Nenhum</option>' + nomesUnicos.map(nome => `<option value="${nome}">${nome}</option>`).join('');
+    }
+
+    function calcularNivel() {
+        const soma = Object.values(atributos).reduce((a, b) => a + b, 0);
+        const nivel = soma - 79 > 1 ? soma - 79 : 1;
+        document.getElementById('display-nivel').innerText = `Nível: ${nivel}`;
+        const statusNivel = document.getElementById('status-nivel-form');
+        if (statusNivel) statusNivel.innerText = `Nível ${nivel}`;
+        return nivel;
+    }
+
+    function renderAtribs() {
+        document.getElementById('atrib-inputs').innerHTML = Object.keys(atributos).map(k => `
+            <div class="atrib-row"><span>${k.toUpperCase()}</span><div class="atrib-controls">
+                <button class="btn-atrib" onclick="mudar('${k}', -1)">-</button>
+                <span style="width:25px; display:inline-block; text-align:center">${atributos[k]}</span>
+                <button class="btn-atrib" onclick="mudar('${k}', 1)">+</button>
+            </div></div>
+        `).join('');
+        calcularNivel();
+    }
+
+    function mudar(k, d) {
+        if(atributos[k]+d >= 1 && atributos[k]+d <= 99) {
+            atributos[k]+=d;
+            renderAtribs();
+        }
+    }
+
+    function gerenciarCinzaFixa(selectArma, idCinzaSelect) {
+        const nomeArma = selectArma.value;
+        const selectCinza = document.getElementById(idCinzaSelect);
+        if(!selectCinza) return;
+
+        let cinzaFixaEncontrada = null;
+        for (let cat in DB.armas) {
+            const armaObj = DB.armas[cat].find(a => a.nome === nomeArma);
+            if(armaObj && armaObj.cinza_fixa) {
+                cinzaFixaEncontrada = armaObj.cinza_fixa;
+                break;
+            }
+        }
+
+        if(cinzaFixaEncontrada) {
+            selectCinza.innerHTML = `<option value="${cinzaFixaEncontrada}">${cinzaFixaEncontrada} (Fixa)</option>`;
+            selectCinza.disabled = true;
+        } else {
+            selectCinza.disabled = false;
+            selectCinza.innerHTML = '<option value="Nenhuma">Nenhuma</option>' + DB.cinzas.map(c => `<option value="${c.nome}">${c.nome}</option>`).join('');
+        }
+    }
+
+    function addArma(mao) {
+        const idUnico = Date.now() + Math.random().toString(36).substr(2, 5);
+        criarSlotsDinamicos(`container-mao-${mao}`, 3, () => {
+            let options = '<option value="Vazio">Vazio</option>';
+            options += '<optgroup label="ARMAS">';
+            for(let categoria in DB.armas) {
+                options += DB.armas[categoria].map(a => `<option value="${a.nome}">${a.nome}</option>`).join('');
+            }
+            options += '</optgroup>';
+            options += '<optgroup label="ESCUDOS">';
+            for(let categoria in DB.escudos) {
+                options += DB.escudos[categoria].map(e => `<option value="${e.nome}">${e.nome}</option>`).join('');
+            }
+            options += '</optgroup>';
+
+            setTimeout(() => {
+                const sel = document.querySelector(`.arma-select[data-id="${idUnico}"]`);
+                if(sel) gerenciarCinzaFixa(sel, `cinza-${idUnico}`);
+            }, 30);
+
+            return `
+                <select class="arma-select arma-${mao}" data-id="${idUnico}" onchange="gerenciarCinzaFixa(this, 'cinza-${idUnico}')">
+                    ${options}
+                </select>
+                <select id="cinza-${idUnico}" class="cinza-select cinza-${mao}">
+                    <option value="Nenhuma">Nenhuma</option>
+                </select>
+            `;
+        });
+    }
+
+    function criarSlotsDinamicos(containerId, maxSlots, htmlCallback) {
+        const c = document.getElementById(containerId);
+        if(c.children.length >= maxSlots) return alert(`Limite máximo de ${maxSlots} slots atingido!`);
+        const div = document.createElement('div');
+        div.className = 'dynamic-item';
+        div.innerHTML = `<button class="btn-remove" onclick="this.parentElement.remove();">X</button>` + htmlCallback(c.children.length);
+        c.appendChild(div);
+    }
+
+    function addTalisma() {
+        criarSlotsDinamicos('container-talismas', 4, () => {
+            let options = '<option value="Vazio">Vazio</option>' + DB.talismas.map(t => `<option value="${t.nome}">${t.nome}</option>`).join('');
+            return `<select class="talisma-item">${options}</select>`;
+        });
+    }
+
+    function addConsumivel() {
+        criarSlotsDinamicos('container-consumiveis', 10, () => {
+            let options = '<option value="Vazio">Vazio</option>' + DB.consumiveis.map(c => `<option value="${c.nome}">${c.nome}</option>`).join('');
+            return `<select class="consumivel-item">${options}</select>`;
+        });
+    }
+
+    function addMagia() {
+        criarSlotsDinamicos('container-magias', 12, () => {
+            let options = '<option value="Vazio">Vazio</option>' + DB.magias.map(m => `<option value="${m.nome}">${m.nome}</option>`).join('');
+            return `
+                <select class="magia-nome">${options}</select>
+                <select class="magia-custo" style="width:120px; display:inline-block; margin-left:5px;">
+                    <option value="1">1 Slot</option>
+                    <option value="2">2 Slots</option>
+                    <option value="3">3 Slots</option>
+                </select>
+            `;
+        });
+    }
+
+    function resumoCurto(texto, limite=145) {
+        if (!texto) return 'Sem descrição tática registrada para esta build.';
+        return texto.length > limite ? texto.substring(0, limite).trim() + '...' : texto;
+    }
+
+    async function carregarBuilds() {
+        const res = await fetch('/builds/');
+        cacheBuilds = await res.json();
+        document.getElementById('build-counter').innerText = cacheBuilds.length;
+        renderizarListaBuilds();
+    }
+
+    function textoBuscaBuild(b) {
+        const partes = [
+            b.titulo,
+            b.descricao,
+            b.atributos?.nivel,
+            b.armadura?.cabeca,
+            b.armadura?.peito,
+            b.armadura?.maos,
+            b.armadura?.pernas,
+            ...(b.talismas || []),
+            ...(b.itens_consumiveis || []),
+            ...((b.feiticos_e_encantamentos || []).map(m => m.nome)),
+            ...((b.armamento?.mao_direita || []).flatMap(a => [a.arma, a.cinza_de_guerra])),
+            ...((b.armamento?.mao_esquerda || []).flatMap(a => [a.arma, a.cinza_de_guerra]))
+        ];
+        return partes.filter(Boolean).join(' ').toLowerCase();
+    }
+
+    function ordenarBuilds(lista) {
+        const criterio = document.getElementById('ordenar-builds')?.value || 'recentes';
+        const copia = [...lista];
+
+        if (criterio === 'antigas') return copia.sort((a, b) => a.id - b.id);
+        if (criterio === 'nome') return copia.sort((a, b) => (a.titulo || '').localeCompare((b.titulo || ''), 'pt-BR', { sensitivity: 'base', numeric: true }));
+        if (criterio === 'nivel_desc') return copia.sort((a, b) => (b.atributos?.nivel || 0) - (a.atributos?.nivel || 0));
+        if (criterio === 'nivel_asc') return copia.sort((a, b) => (a.atributos?.nivel || 0) - (b.atributos?.nivel || 0));
+
+        return copia.sort((a, b) => b.id - a.id);
+    }
+
+    function renderizarListaBuilds() {
+        const busca = (document.getElementById('busca-builds')?.value || '').trim().toLowerCase();
+        let buildsFiltradas = cacheBuilds;
+
+        if (busca) {
+            buildsFiltradas = cacheBuilds.filter(b => textoBuscaBuild(b).includes(busca));
+        }
+
+        buildsFiltradas = ordenarBuilds(buildsFiltradas);
+        const contadorVisiveis = document.getElementById('build-visiveis-counter');
+        if (contadorVisiveis) contadorVisiveis.innerText = buildsFiltradas.length;
+
+        if (!cacheBuilds.length) {
+            document.getElementById('lista-builds').innerHTML = `
+                <div class="empty-state">
+                    <h3>Nenhuma build foi registrada ainda</h3>
+                    <p>Comece preenchendo o painel à esquerda e salve sua primeira memória de combate. Depois disso, ela aparecerá aqui com opções para editar, compartilhar por link e exportar como print.</p>
+                </div>
+            `;
+            return;
+        }
+
+        if (!buildsFiltradas.length) {
+            document.getElementById('lista-builds').innerHTML = `
+                <div class="empty-state">
+                    <h3>Nenhuma build encontrada</h3>
+                    <p>Não encontrei nenhuma memória compatível com sua busca atual. Tente procurar pelo nome da build, arma, talismã, magia, consumível ou parte da descrição.</p>
+                </div>
+            `;
+            return;
+        }
+
+        document.getElementById('lista-builds').innerHTML = buildsFiltradas.map(b => {
+            const totalTalismas = (b.talismas || []).length;
+            const totalMagias = (b.feiticos_e_encantamentos || []).length;
+            const totalArmas = ((b.armamento?.mao_direita || []).length + (b.armamento?.mao_esquerda || []).length);
+            return `
+                <div class="build-card">
+                    <span class="build-id-ribbon">Memória #${b.id}</span>
+                    <div>
+                        <h2 onclick="acionarAbrirBuild(${b.id})">${b.titulo}</h2>
+                        <div class="build-meta">
+                            <span class="mini-tag">ID #${b.id}</span>
+                            <span class="mini-tag">Nível ${b.atributos?.nivel ?? '-'}</span>
+                            <span class="mini-tag">${totalArmas} armamentos</span>
+                            <span class="mini-tag">${totalTalismas} talismãs</span>
+                            <span class="mini-tag">${totalMagias} magias</span>
+                        </div>
+                        <p class="build-desc">${resumoCurto(b.descricao)}</p>
+                    </div>
+                    <div class="build-actions">
+                        <button class="btn-save" style="margin-top:0; width:auto;" onclick="acionarAbrirBuild(${b.id})">Ver</button>
+                        <button class="btn-outline" onclick="acionarPrepararEdicao(${b.id})">Editar</button>
+                        <button class="btn-success" onclick="copiarLinkBuild(${b.id})">Copiar link</button>
+                        <button class="btn-print" onclick="exportarPrintBuild(${b.id})">Baixar print</button>
+                        <button class="btn-danger" onclick="acionarExcluirBuild(${b.id})">Excluir</button>
+                    </div>
+                </div>
+            `;
+        }).join('');
+    }
+
+    function gerarLinkCompartilhamento(id) {
+        return `${window.location.origin}/compartilhar/${id}`;
+    }
+
+    function copiarTextoCompatibilidade(texto) {
+        if (navigator.clipboard && window.isSecureContext) {
+            return navigator.clipboard.writeText(texto);
+        }
+        const areaTemporaria = document.createElement('textarea');
+        areaTemporaria.value = texto;
+        areaTemporaria.style.position = 'fixed';
+        areaTemporaria.style.left = '-9999px';
+        document.body.appendChild(areaTemporaria);
+        areaTemporaria.focus();
+        areaTemporaria.select();
+        document.execCommand('copy');
+        document.body.removeChild(areaTemporaria);
+        return Promise.resolve();
+    }
+
+    async function copiarLinkBuild(id) {
+        const link = gerarLinkCompartilhamento(id);
+        try {
+            await copiarTextoCompatibilidade(link);
+            alert(`Link da build copiado:\n${link}`);
+        } catch (e) {
+            prompt("Não consegui copiar automaticamente. Copie o link abaixo:", link);
+        }
+    }
+
+    function exportarPrintBuild(id) {
+        const link = document.createElement('a');
+        link.href = `/exportar/${id}.svg`;
+        link.download = `elden_builder_build_${id}.svg`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }
+
+    function acionarAbrirBuild(id) {
+        const b = cacheBuilds.find(item => item.id === id);
+        if (b) abrirBuild(b);
+    }
+
+    function acionarPrepararEdicao(id) {
+        const b = cacheBuilds.find(item => item.id === id);
+        if (b) prepararEdicao(b);
+    }
+
+    async function acionarExcluirBuild(id) {
+        const b = cacheBuilds.find(item => item.id === id);
+        const nomeBuild = b ? b.titulo : `Build ${id}`;
+        const confirmar = confirm(`Tem certeza que deseja excluir a build "${nomeBuild}"? Essa ação remove a memória salva da build.`);
+        if (!confirmar) return;
+
+        const res = await fetch(`/builds/${id}`, { method: 'DELETE' });
+        if (!res.ok) {
+            let mensagem = "Erro ao excluir a build.";
+            try {
+                const erro = await res.json();
+                if (erro.detail) mensagem = erro.detail;
+            } catch (e) {}
+            alert(mensagem);
+            return;
+        }
+
+        if (editandoID === id) resetarForm();
+        await carregarBuilds();
+        alert("Build excluída com sucesso.");
+    }
+
+    function abrirBuild(b) {
+        document.getElementById('view-titulo').innerText = b.titulo;
+        document.getElementById('view-descricao').innerText = b.descricao || 'Esta build não possui uma descrição detalhada registrada.';
+
+        const totalArmas = (b.armamento.mao_direita || []).length + (b.armamento.mao_esquerda || []).length;
+        const slotsUsados = (b.feiticos_e_encantamentos || []).reduce((total, magia) => total + Number(magia.slots_ocupados || 0), 0);
+        document.getElementById('view-meta-id').innerText = `#${b.id}`;
+        document.getElementById('view-meta-nivel').innerText = b.atributos.nivel;
+        document.getElementById('view-meta-armas').innerText = totalArmas;
+        document.getElementById('view-meta-slots').innerText = `${slotsUsados}/12`;
+
+        document.getElementById('view-stats').innerHTML = `<div class="atrib-row" style="color:var(--gold-strong)"><span>NÍVEL DO MACULADO</span><b>${b.atributos.nivel}</b></div>` +
+            Object.entries(b.atributos).filter(([k]) => !['nivel'].includes(k)).map(([k,v]) => `<div class="atrib-row"><span>${k.toUpperCase()}</span><b>${v}</b></div>`).join('');
+
+        document.getElementById('view-armadura').innerHTML = `
+            <div class="view-item"><strong>Elmo</strong><small>${b.armadura.cabeca}</small></div>
+            <div class="view-item"><strong>Armadura</strong><small>${b.armadura.peito}</small></div>
+            <div class="view-item"><strong>Manoplas</strong><small>${b.armadura.maos}</small></div>
+            <div class="view-item"><strong>Grevas</strong><small>${b.armadura.pernas}</small></div>
+        `;
+
+        const renderArmasView = (lista) => {
+            if (!lista.length) return '<p class="muted">Nenhum armamento equipado neste lado.</p>';
+            return lista.map(a => `<div class="view-item"><strong>${a.arma}</strong><small>Cinza/Habilidade: ${a.cinza_de_guerra}</small></div>`).join('');
+        };
+        document.getElementById('view-mao-dir').innerHTML = renderArmasView(b.armamento.mao_direita);
+        document.getElementById('view-mao-esq').innerHTML = renderArmasView(b.armamento.mao_esquerda);
+
+        const tags = (l) => l.length ? l.map(i => `<span class="tag">${i}</span>`).join('') : '<i>Nenhum</i>';
+        document.getElementById('view-talismas-elixir').innerHTML = `
+            <p><b>Talismãs Equipados:</b></p>${tags(b.talismas)}
+            <p style="margin-top:15px;"><b>Elixir Magnífico:</b></p>
+            <span class="tag">${b.elixir_magnifico.lagrima_cristalina_1}</span>
+            <span class="tag">${b.elixir_magnifico.lagrima_cristalina_2}</span>
+        `;
+
+        document.getElementById('view-magias').innerHTML = b.feiticos_e_encantamentos.length ?
+            b.feiticos_e_encantamentos.map(m => `<div class="atrib-row"><span>${m.nome}</span><b>Slots: ${m.slots_ocupados}</b></div>`).join('') : '<i>Nenhum Alocado</i>';
+
+        document.getElementById('view-consumiveis').innerHTML = tags(b.itens_consumiveis);
+        document.getElementById('btn-copiar-link-modal').onclick = () => copiarLinkBuild(b.id);
+        document.getElementById('btn-abrir-link-modal').onclick = () => window.open(`/compartilhar/${b.id}`, '_blank');
+        document.getElementById('btn-exportar-print-modal').onclick = () => exportarPrintBuild(b.id);
+        document.getElementById('modal-view').style.display = 'flex';
+    }
+
+    function fecharModal() {
+        document.getElementById('modal-view').style.display = 'none';
+    }
+
+    async function salvarBuild() {
+        const tLista = Array.from(document.querySelectorAll('.talisma-item')).map(i => i.value).filter(v => v !== "" && v !== "Vazio");
+        if(new Set(tLista).size !== tLista.length) return alert("Erro de Graça: Você não pode equipar dois talismãs idênticos!");
+
+        let totalMemoria = 0;
+        const mLista = Array.from(document.querySelectorAll('#container-magias .dynamic-item')).map(el => {
+            const cost = parseInt(el.querySelector('.magia-custo').value);
+            totalMemoria += cost;
+            return { nome: el.querySelector('.magia-nome').value, slots_ocupados: cost };
+        }).filter(m => m.nome !== "" && m.nome !== "Vazio");
+
+        if(totalMemoria > 12) return alert(`Erro de Memória: Espaços de Slots estourados (${totalMemoria}/12 slots utilizados).`);
+
+        const mapearArmas = (mao) => {
+            const container = document.getElementById(`container-mao-${mao}`);
+            if(!container) return [];
+            return Array.from(container.querySelectorAll('.dynamic-item')).map(el => {
+                return { arma: el.querySelector('.arma-select').value, cinza_de_guerra: el.querySelector('.cinza-select').value };
+            }).filter(x => x.arma !== "Vazio");
+        };
+
+        const payload = {
+            titulo: document.getElementById('titulo').value || "Maculado Sem Nome",
+            descricao: document.getElementById('descricao').value,
+            atributos: {
+                nivel: calcularNivel(), vigor: atributos.Vigor, mente: atributos.Mente, tenacidade: atributos.Tenacidade,
+                forca: atributos.Forca, destreza: atributos.Destreza, inteligencia: atributos.Inteligencia, fe: atributos.Fe, arcano: atributos.Arcano
+            },
+            armamento: { mao_direita: mapearArmas('dir'), mao_esquerda: mapearArmas('esq') },
+            armadura: { cabeca: document.getElementById('cabeca').value, peito: document.getElementById('peito').value, maos: document.getElementById('maos').value, pernas: document.getElementById('pernas').value },
+            talismas: tLista,
+            elixir_magnifico: { lagrima_cristalina_1: document.getElementById('elixir1').value, lagrima_cristalina_2: document.getElementById('elixir2').value },
+            feiticos_e_encantamentos: mLista,
+            itens_consumiveis: Array.from(document.querySelectorAll('.consumivel-item')).map(i => i.value).filter(v => v !== "" && v !== "Vazio")
+        };
+
+        const url = editandoID ? `/builds/${editandoID}` : '/builds/';
+        const res = await fetch(url, { method: editandoID ? 'PUT' : 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload) });
+        if(!res.ok) {
+            const status = document.getElementById('status-salvamento');
+            if (status) status.innerText = 'Erro ao salvar';
+            alert("Erro na Tábua da Graça ao salvar dados.");
+            return;
+        }
+        const status = document.getElementById('status-salvamento');
+        if (status) status.innerText = editandoID ? 'Alteração gravada' : 'Build gravada';
+        resetarForm();
+        carregarBuilds();
+    }
+
+    function prepararEdicao(b) {
+        resetarForm();
+        editandoID = b.id;
+        document.getElementById('form-title').innerText = "Alterando Memória";
+        const statusModo = document.getElementById('status-modo-form');
+        if (statusModo) statusModo.innerText = `Editando #${b.id}`;
+        const statusSalvamento = document.getElementById('status-salvamento');
+        if (statusSalvamento) statusSalvamento.innerText = 'Editando memória existente';
+        document.getElementById('titulo').value = b.titulo;
+        document.getElementById('descricao').value = b.descricao;
+        document.getElementById('cabeca').value = b.armadura.cabeca;
+        document.getElementById('peito').value = b.armadura.peito;
+        document.getElementById('maos').value = b.armadura.maos;
+        document.getElementById('pernas').value = b.armadura.pernas;
+        document.getElementById('elixir1').value = b.elixir_magnifico.lagrima_cristalina_1;
+        document.getElementById('elixir2').value = b.elixir_magnifico.lagrima_cristalina_2;
+
+        atributos = { Vigor: b.atributos.vigor, Mente: b.atributos.mente, Tenacidade: b.atributos.tenacidade, Forca: b.atributos.forca, Destreza: b.atributos.destreza, Inteligencia: b.atributos.inteligencia, Fe: b.atributos.fe, Arcano: b.atributos.arcano };
+        renderAtribs();
+
+        b.armamento.mao_direita.forEach(() => addArma('dir'));
+        document.querySelectorAll('#container-mao-dir .dynamic-item').forEach((el, i) => {
+            const selectArma = el.querySelector('.arma-select');
+            selectArma.value = b.armamento.mao_direita[i].arma;
+            gerenciarCinzaFixa(selectArma, selectArma.nextElementSibling.id);
+            selectArma.nextElementSibling.value = b.armamento.mao_direita[i].cinza_de_guerra;
+        });
+
+        b.armamento.mao_esquerda.forEach(() => addArma('esq'));
+        document.querySelectorAll('#container-mao-esq .dynamic-item').forEach((el, i) => {
+            const selectArma = el.querySelector('.arma-select');
+            selectArma.value = b.armamento.mao_esquerda[i].arma;
+            gerenciarCinzaFixa(selectArma, selectArma.nextElementSibling.id);
+            selectArma.nextElementSibling.value = b.armamento.mao_esquerda[i].cinza_de_guerra;
+        });
+
+        b.talismas.forEach(() => addTalisma());
+        document.querySelectorAll('.talisma-item').forEach((el, i) => el.value = b.talismas[i]);
+
+        b.feiticos_e_encantamentos.forEach(() => addMagia());
+        document.querySelectorAll('#container-magias .dynamic-item').forEach((el, i) => {
+            el.querySelector('.magia-nome').value = b.feiticos_e_encantamentos[i].nome;
+            el.querySelector('.magia-custo').value = b.feiticos_e_encantamentos[i].slots_ocupados;
+        });
+
+        b.itens_consumiveis.forEach(() => addConsumivel());
+        document.querySelectorAll('.consumivel-item').forEach((el, i) => el.value = b.itens_consumiveis[i]);
+        document.getElementById('btn-cancelar').style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function resetarForm() {
+        editandoID = null;
+        document.getElementById('form-title').innerText = "Forjar Build";
+        const statusModo = document.getElementById('status-modo-form');
+        if (statusModo) statusModo.innerText = 'Nova build';
+        const statusSalvamento = document.getElementById('status-salvamento');
+        if (statusSalvamento) statusSalvamento.innerText = 'Pronta para forjar';
+        document.getElementById('titulo').value = '';
+        document.getElementById('descricao').value = '';
+        document.getElementById('cabeca').value = 'Nenhum';
+        document.getElementById('peito').value = 'Nenhum';
+        document.getElementById('maos').value = 'Nenhum';
+        document.getElementById('pernas').value = 'Nenhum';
+        document.getElementById('elixir1').value = 'Nenhum';
+        document.getElementById('elixir2').value = 'Nenhum';
+        document.getElementById('container-mao-dir').innerHTML = '';
+        document.getElementById('container-mao-esq').innerHTML = '';
+        document.getElementById('container-talismas').innerHTML = '';
+        document.getElementById('container-magias').innerHTML = '';
+        document.getElementById('container-consumiveis').innerHTML = '';
+        document.getElementById('btn-cancelar').style.display = 'none';
+        atributos = { Vigor: 10, Mente: 10, Tenacidade: 10, Forca: 10, Destreza: 10, Inteligencia: 10, Fe: 10, Arcano: 10 };
+        renderAtribs();
+    }
+
+    renderAtribs();
+    inicializarBancoDados();
+</script>
+</body>
+</html>

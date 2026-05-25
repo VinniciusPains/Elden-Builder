@@ -1,0 +1,1098 @@
+{
+  "Adagas": [
+    {
+      "nome": "Adaga",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Punhal Negro",
+      "cinza_fixa": "Lâmina da Morte"
+    },
+    {
+      "nome": "Reduvia",
+      "cinza_fixa": "Reduvia: Lâmina de Sangue"
+    },
+    {
+      "nome": "Misericórdia",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Faca",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Faca Manchada de Sangue",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Faca de Erdsteel",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Cinquedea",
+      "cinza_fixa": "Investida Bestial"
+    },
+    {
+      "nome": "Wakizashi",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Kris de Pedrilhante",
+      "cinza_fixa": "Dardo de Pedrilhante"
+    },
+    {
+      "nome": "Ferrão do Escorpião",
+      "cinza_fixa": "Ferrão Perfurante"
+    },
+    {
+      "nome": "Foice dos Celebrantes",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Foice de Marfim",
+      "cinza_fixa": "Névoa Reluzente"
+    }
+  ],
+  "Espadas Retas": [
+    {
+      "nome": "Espada Curta",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Longa",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Larga",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Nobre",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada de Guerra",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Ornamental Reta",
+      "cinza_fixa": "Postura Dourada"
+    },
+    {
+      "nome": "Espada de Santa Trina",
+      "cinza_fixa": "Névoa do Sono"
+    },
+    {
+      "nome": "Espada da Noite e da Chama",
+      "cinza_fixa": "Postura da Noite e da Chama"
+    },
+    {
+      "nome": "Espada Lazuli de Pedrilhante",
+      "cinza_fixa": "Corte de Pedrilhante"
+    },
+    {
+      "nome": "Espada de Cristal",
+      "cinza_fixa": "Lâmina Giratória"
+    },
+    {
+      "nome": "Espada do Cavaleiro Cariano",
+      "cinza_fixa": "Grande Espada Cariana"
+    },
+    {
+      "nome": "Regalia de Eochaid",
+      "cinza_fixa": "Dança de Eochaid"
+    },
+    {
+      "nome": "Espada Codificada",
+      "cinza_fixa": "Lâmina Inbloqueável"
+    },
+    {
+      "nome": "Epitáfio Dourado",
+      "cinza_fixa": "Juramento da Ordem Áurea"
+    },
+    {
+      "nome": "Espada do Cavaleiro de Miquella",
+      "cinza_fixa": "Postura Sagrada"
+    }
+  ],
+  "Espadas Grandes": [
+    {
+      "nome": "Claymore",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Bastarda",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Grande do Servo",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Grande do Cavaleiro",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Grande do Cavaleiro Banido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Flamberge",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Grande de Ferro",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Grande Bifurcada",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Grande da Gárgula",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Lâmina Negra da Gárgula",
+      "cinza_fixa": "Lâmina Negra"
+    },
+    {
+      "nome": "Espada Grande de Ordovis",
+      "cinza_fixa": "Vórtice de Ordovis"
+    },
+    {
+      "nome": "Espada do Lorde de Alabastro",
+      "cinza_fixa": "Repulsão Gravitacional"
+    },
+    {
+      "nome": "Campanário de Helphen",
+      "cinza_fixa": "Chama Fantasmagórica"
+    },
+    {
+      "nome": "Lâmina Blasfema",
+      "cinza_fixa": "Chamas do Usurpador"
+    },
+    {
+      "nome": "Espada da Relíquia Sagrada",
+      "cinza_fixa": "Onda Dourada"
+    },
+    {
+      "nome": "Espada Grande da Lua Negra",
+      "cinza_fixa": "Espada da Lua Negra"
+    },
+    {
+      "nome": "Espada Grande da Ordem Áurea",
+      "cinza_fixa": "Estabelecer Ordem"
+    },
+    {
+      "nome": "Espada Inseparável",
+      "cinza_fixa": "Chama Sagrada"
+    },
+    {
+      "nome": "Espada do Executor Marais",
+      "cinza_fixa": "Dança de Eochaid"
+    }
+  ],
+  "Espadas Colossais": [
+    {
+      "nome": "Zweihander",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Grande",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada do Cavaleiro Troll",
+      "cinza_fixa": "Espada Cariana Troll"
+    },
+    {
+      "nome": "Espada Grande do Cão de Guarda",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Lâmina Negra de Maliketh",
+      "cinza_fixa": "Destino da Morte"
+    },
+    {
+      "nome": "Espada Grande do Matador de Deuses",
+      "cinza_fixa": "Chama da Rainha Negra"
+    },
+    {
+      "nome": "Espada Grande das Ruínas",
+      "cinza_fixa": "Onda da Ruína"
+    },
+    {
+      "nome": "Espada Grande do Flagelo Estelar",
+      "cinza_fixa": "Chamado Estelar"
+    },
+    {
+      "nome": "Espada Grande Real",
+      "cinza_fixa": "Lua de Ranni"
+    },
+    {
+      "nome": "Espada Grande Enxertada",
+      "cinza_fixa": "Juramento de Vingança"
+    },
+    {
+      "nome": "Espada Dourada do Troll",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Esmagador de Trolls",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Clava",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado Grande do Duelista",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado Grande Apodrecido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado de Godfrey",
+      "cinza_fixa": "Fissura Régia"
+    }
+  ],
+  "Espadas Curvas": [
+    {
+      "nome": "Cimitarra",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Shamshir",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Falcion",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grossmesser",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Curva do Bandido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Shotel",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Eclipse Shotel",
+      "cinza_fixa": "Chama da Morte"
+    },
+    {
+      "nome": "Lâmina de Magma",
+      "cinza_fixa": "Chuva de Magma"
+    },
+    {
+      "nome": "Espada Curva do Deus-Serpente",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Lâmina Louva-a-Deus",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Curva Fluida",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Asa de Astel",
+      "cinza_fixa": "Nebulosa"
+    },
+    {
+      "nome": "Espada Curva do Homem-Fera",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Curva do Catador",
+      "cinza_fixa": null
+    }
+  ],
+  "Espadas Curvas Grandes": [
+    {
+      "nome": "Presa do Cão de Caça",
+      "cinza_fixa": "Fineza do Cão de Caça"
+    },
+    {
+      "nome": "Dismounter",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Cutelo do Presságio",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Lâmina Flamejante do Monge",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espada Escamada do Dragão de Magma",
+      "cinza_fixa": "Escamas de Magma"
+    },
+    {
+      "nome": "Espada Amaldiçoada de Morgott",
+      "cinza_fixa": "Talho da Maldição de Sangue"
+    },
+    {
+      "nome": "Espada Curva de Zamor",
+      "cinza_fixa": "Tempestade de Zamor"
+    },
+    {
+      "nome": "Espada Grande do Lorde Ônix",
+      "cinza_fixa": "Repulsão Ônix"
+    }
+  ],
+  "Katanas": [
+    {
+      "nome": "Uchigatana",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Nagakiba",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Rios de Sangue",
+      "cinza_fixa": "Empilhador de Cadáveres"
+    },
+    {
+      "nome": "Mão de Malenia",
+      "cinza_fixa": "Dança das Aves Aquáticas"
+    },
+    {
+      "nome": "Véu Lunar",
+      "cinza_fixa": "Luz Transiente"
+    },
+    {
+      "nome": "Lâmina de Minério Meteórico",
+      "cinza_fixa": "Corte Gravitacional"
+    },
+    {
+      "nome": "Lâmina de Escamas de Dragão",
+      "cinza_fixa": "Espada Relâmpago Congelante"
+    },
+    {
+      "nome": "Lâmina de Osso de Serpente",
+      "cinza_fixa": "Talho Venenoso"
+    }
+  ],
+  "Espadas Duplas": [
+    {
+      "nome": "Lâmina Dupla",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Esfolador de Pele Divina",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Espadas Duplas do Cavaleiro Gêmeo",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Lâmina Dupla da Gárgula",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Lâminas Negras da Gárgula",
+      "cinza_fixa": "Lâmina Negra"
+    },
+    {
+      "nome": "Lâmina Dupla de Eleonora",
+      "cinza_fixa": "Dança de Sangue"
+    }
+  ],
+  "Machados": [
+    {
+      "nome": "Machado de Mão",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado Bifurcado",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado de Batalha",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado Distorcido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado de Mandíbula",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Cutelo de Ferro",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado das Terras Altas",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado Sacrificial",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado de Rosus",
+      "cinza_fixa": "Chamado dos Mortos"
+    },
+    {
+      "nome": "Machado do Falcão da Tempestade",
+      "cinza_fixa": "Tempestade Trovejante"
+    },
+    {
+      "nome": "Lâmina Ondulada",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Cutelo dos Celebrantes",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado Congelado",
+      "cinza_fixa": "Névoa Congelante"
+    }
+  ],
+  "Grandes Machados": [
+    {
+      "nome": "Machado Grande",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado Crescente",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado de Cabo Longo",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado Grande do Executor",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Cutelo do Matador de Presságios",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Âncora Enferrujada",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Chifre Alado",
+      "cinza_fixa": "Rugido Ancestral"
+    },
+    {
+      "nome": "Faca de Açougueiro",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado Grande da Gárgula",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Machado Negro da Gárgula",
+      "cinza_fixa": "Rugido Negro"
+    },
+    {
+      "nome": "Machado de Godrick",
+      "cinza_fixa": "Eu Ordeno, Ajoelhe-se!"
+    }
+  ],
+  "Martelos": [
+    {
+      "nome": "Clava",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Clava Curva",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Clava com Espinhos",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Clava de Pedra",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Martelo",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Maça Flamejante do Monge",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Maça",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Estrela da Manhã",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Picareta de Guerra",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Trompa do Enviado",
+      "cinza_fixa": "Bolhas Oraculares"
+    },
+    {
+      "nome": "Cetro do Onisciente",
+      "cinza_fixa": "Conhecimento do Todo"
+    },
+    {
+      "nome": "Martelo Fluido Nox",
+      "cinza_fixa": "Fluxo Noturno"
+    },
+    {
+      "nome": "Dedo Anelado",
+      "cinza_fixa": "Garra do Dedo"
+    },
+    {
+      "nome": "Martelo de Marika",
+      "cinza_fixa": "Martelo Dourado"
+    }
+  ],
+  "Grandes Martelos": [
+    {
+      "nome": "Clava Grande",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Maça",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Picareta",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Martelo de Tijolo",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Martelo de Batalha",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Martelo de Batalha Apodrecido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grandes Estrelas",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Clava Curva",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Martelo do Grande Chifre",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Candelabro de Crânio",
+      "cinza_fixa": "Chama do Crânio"
+    },
+    {
+      "nome": "Cetro do Devorador",
+      "cinza_fixa": "Devorador de Mundos"
+    },
+    {
+      "nome": "Trompa Longa do Enviado",
+      "cinza_fixa": "Chuva de Bolhas"
+    }
+  ],
+  "Armas Colossais": [
+    {
+      "nome": "Esmaga-Gigantes",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Cadoço Infernal do Prelado",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Clava",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Cajado do Cão de Guarda",
+      "cinza_fixa": "Feitiço do Vigia"
+    },
+    {
+      "nome": "Cajado do Avatar",
+      "cinza_fixa": "Luz da Árvore Menor"
+    },
+    {
+      "nome": "Grande Trompa do Enviado",
+      "cinza_fixa": "Grande Oráculo de Bolhas"
+    },
+    {
+      "nome": "Roda de Ghiza",
+      "cinza_fixa": "Roda Giratória"
+    },
+    {
+      "nome": "Mandíbula da Besta Cadente",
+      "cinza_fixa": "Presa Gravitacional"
+    }
+  ],
+  "Lanças": [
+    {
+      "nome": "Lança Curta",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Lança",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Pique",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Partizana",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Lança com Espinhos",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Naginata Cruzada",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Arpão do Homem de Barro",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Ancinho dos Celebrantes",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Tocha-Lança",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Girândola do Inquisidor",
+      "cinza_fixa": "Chama do Prelado"
+    },
+    {
+      "nome": "Raio de Gransax",
+      "cinza_fixa": "Lança Relâmpago Ancestral"
+    },
+    {
+      "nome": "Lança da Árvore",
+      "cinza_fixa": "Ordem Sagrada"
+    }
+  ],
+  "Grandes Lanças": [
+    {
+      "nome": "Lança de Guerra",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Árvore de Siluria",
+      "cinza_fixa": "Ai de Siluria"
+    },
+    {
+      "nome": "Lança de Guerra de Vyke",
+      "cinza_fixa": "Frenesi Flamejante"
+    },
+    {
+      "nome": "Lança Sagrada de Mohgwyn",
+      "cinza_fixa": "Ritual da Dádiva de Sangue"
+    },
+    {
+      "nome": "Caçadora de Serpentes",
+      "cinza_fixa": "Grande Caçadora de Serpentes"
+    }
+  ],
+  "Alabardas": [
+    {
+      "nome": "Alabarda",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Alabarda do Cavaleiro Banido",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Lucerna",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Glaive",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Shotel da Milícia Vulgar",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Serra da Milícia Vulgar",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Lança-Espada do Guardião",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Glaive do Cavaleiro da Noite",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Glaive da Praga",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Alabarda Crescente Ondulada",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Alabarda Dourada",
+      "cinza_fixa": "Juramento Dourado"
+    },
+    {
+      "nome": "Alabarda Dracônica",
+      "cinza_fixa": "Giro Relâmpago Congelante"
+    },
+    {
+      "nome": "Alabarda da Gárgula",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Alabarda Negra da Gárgula",
+      "cinza_fixa": "Tornado Negro"
+    },
+    {
+      "nome": "Foice de Guerra de Loretta",
+      "cinza_fixa": "Talho de Loretta"
+    },
+    {
+      "nome": "Estandarte do Comandante",
+      "cinza_fixa": "Estandarte de Guerra"
+    }
+  ],
+  "Foices": [
+    {
+      "nome": "Foice",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Foice Sepulcral",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Foice Halo",
+      "cinza_fixa": "Disco de Luz de Miquella"
+    },
+    {
+      "nome": "Foice Alada",
+      "cinza_fixa": "Asas Angelicais"
+    }
+  ],
+  "Chicotes": [
+    {
+      "nome": "Chicote",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Chicote Espinhoso",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Chicote de Pétalas de Hoslow",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Castiçal-Chicote de Magma",
+      "cinza_fixa": "Mar de Magma"
+    },
+    {
+      "nome": "Trança Vermelha do Gigante",
+      "cinza_fixa": "Chamas do Gigante"
+    },
+    {
+      "nome": "Urumi",
+      "cinza_fixa": null
+    }
+  ],
+  "Punhos": [
+    {
+      "nome": "Caestus",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Caestus com Espinhos",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Katar",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Osso Aderente",
+      "cinza_fixa": "Roubo Vital"
+    },
+    {
+      "nome": "Prótese do Veterano",
+      "cinza_fixa": "Rajada Trovejante"
+    },
+    {
+      "nome": "Pata Cifrada",
+      "cinza_fixa": "Lâmina Inbloqueável"
+    },
+    {
+      "nome": "Dragão Enxertado",
+      "cinza_fixa": "Testemunhem-me!"
+    },
+    {
+      "nome": "Bola de Ferro",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Punho Estelar",
+      "cinza_fixa": null
+    }
+  ],
+  "Garras": [
+    {
+      "nome": "Garras Gancho",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Garras do Cão de Caça",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Presa Venenosa",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Garras do Rapinante",
+      "cinza_fixa": null
+    }
+  ],
+  "Arcos": [
+    {
+      "nome": "Arco Curto",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Arco Composto",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Arco Longo",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Arco Albinaúrico",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Arco Negro",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Arco de Chifre",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Arco da Serpente",
+      "cinza_fixa": "Disparo Poderoso"
+    },
+    {
+      "nome": "Arco da Térvore",
+      "cinza_fixa": "Chuva Dourada"
+    }
+  ],
+  "Grandes Arcos": [
+    {
+      "nome": "Grande Arco",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Arco do Golem",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Grande Arco da Térvore",
+      "cinza_fixa": "Chuva Dourada"
+    },
+    {
+      "nome": "Grande Arco do Leão",
+      "cinza_fixa": "Chuva de Radahn"
+    }
+  ],
+  "Bestas": [
+    {
+      "nome": "Besta Leve",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Besta Pesada",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Arbalesta",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Besta Chave Negra de Crepus",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Besta de Polia",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Besta da Lua Cheia",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Besta do Soldado",
+      "cinza_fixa": null
+    }
+  ],
+  "Ballistas": [
+    {
+      "nome": "Ballista de Mão",
+      "cinza_fixa": null
+    },
+    {
+      "nome": "Canhão de Jarro",
+      "cinza_fixa": null
+    }
+  ],
+  "Selos Sagrados": [
+    {
+      "nome": "Selo dos Dedos",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Selo Matador de Deuses",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Selo de Pedra de Cascalho",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Selo do Gigante",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Selo da Térvore",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Selo da Ordem Áurea",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Selo da Marca da Garra",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Selo da Chama Frenética",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Selo da Comunhão Dracônica",
+      "cinza_fixa": "Nenhuma"
+    }
+  ],
+  "Cajados": [
+    {
+      "nome": "Cajado do Astrólogo",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado de Pedrilhante",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado de Pedrilhante da Academia",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado de Lâmina Cintilante Cariana",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado de Pedrilhante Cariana",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cetro Real Cariano",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado da Rainha Demi-Humana",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado do Escavador",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado de Pedrilhante de Gelmir",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado de Pedrilhante de Lusat",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado de Pedrilhante de Azur",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado Meteórico",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado da Perda",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado de Cristal Apodrecido",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado de Cristal",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado do Príncipe da Morte",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado do Culpado",
+      "cinza_fixa": "Nenhuma"
+    },
+    {
+      "nome": "Cajado Albinaúrico",
+      "cinza_fixa": "Nenhuma"
+    }
+  ]
+}

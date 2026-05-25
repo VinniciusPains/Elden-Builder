@@ -1,0 +1,194 @@
+{
+  "Lágrimas Cristalinas : Vida e Cura": [
+    {
+      "nome": "Lágrima Cristalina Carmesim",
+      "efeito": "Restaura metade do HP total no Elixir Magnífico"
+    },
+    {
+      "nome": "Lágrima Cristalina Carmesim Borbulhante",
+      "efeito": "Restaura HP automaticamente quando o usuário está prestes a morrer"
+    },
+    {
+      "nome": "Lágrima Cristalina Carmesim Opalina",
+      "efeito": "Aumenta temporariamente a negação de danos físicos e cura o usuário"
+    }
+  ],
+  "Lágrimas Cristalinas : FP e Mana": [
+    {
+      "nome": "Lágrima Cristalina Cerúlea",
+      "efeito": "Restaura metade do FP total no Elixir Magnífico"
+    },
+    {
+      "nome": "Lágrima Cristalina Cerúlea Oculta",
+      "efeito": "Elimina temporariamente todo o consumo de FP"
+    }
+  ],
+  "Lágrimas Cristalinas : Resistência e Stamina": [
+    {
+      "nome": "Lágrima Cristalina Verde",
+      "efeito": "Aumenta temporariamente a velocidade de recuperação de estamina"
+    },
+    {
+      "nome": "Lágrima Cristalina Verde Explosiva",
+      "efeito": "Aumenta temporariamente a estamina máxima"
+    }
+  ],
+  "Lágrimas Cristalinas : Atributos": {
+    "Força": [
+      {
+        "nome": "Lágrima Nodular da Força",
+        "efeito": "Aumenta temporariamente a Força (+10)"
+      }
+    ],
+    "Destreza": [
+      {
+        "nome": "Lágrima Nodular da Destreza",
+        "efeito": "Aumenta temporariamente a Destreza (+10)"
+      }
+    ],
+    "Inteligência": [
+      {
+        "nome": "Lágrima Nodular da Inteligência",
+        "efeito": "Aumenta temporariamente a Inteligência (+10)"
+      }
+    ],
+    "Fé": [
+      {
+        "nome": "Lágrima Nodular da Fé",
+        "efeito": "Aumenta temporariamente a Fé (+10)"
+      }
+    ],
+    "Arcano": [
+      {
+        "nome": "Lágrima Nodular do Arcano",
+        "efeito": "Aumenta temporariamente o Arcano (+10)"
+      }
+    ]
+  },
+  "Lágrimas Cristalinas : Defesa": {
+    "Defesa Geral": [
+      {
+        "nome": "Lágrima Cristalina Opalina",
+        "efeito": "Aumenta temporariamente todas as negações de dano"
+      }
+    ],
+    "Resistência Física": [
+      {
+        "nome": "Lágrima de Bolha Opalina",
+        "efeito": "Reduz significativamente o próximo dano recebido (escudo de bolha)"
+      }
+    ],
+    "Resistência Mágica": [
+      {
+        "nome": "Lágrima Endurecida Mágica",
+        "efeito": "Aumenta temporariamente a negação de dano mágico"
+      }
+    ],
+    "Resistência a Fogo": [
+      {
+        "nome": "Lágrima Endurecida Flamejante",
+        "efeito": "Aumenta temporariamente a negação de dano de fogo"
+      }
+    ],
+    "Resistência a Relâmpago": [
+      {
+        "nome": "Lágrima Endurecida Relampejante",
+        "efeito": "Aumenta temporariamente a negação de dano de raio"
+      }
+    ],
+    "Resistência Sagrada": [
+      {
+        "nome": "Lágrima Endurecida Sagrada",
+        "efeito": "Aumenta temporariamente a negação de dano sagrado"
+      }
+    ]
+  },
+  "Lágrimas Cristalinas : Ataque Elemental": {
+    "Dano Mágico": [
+      {
+        "nome": "Lágrima Rachada Mágica",
+        "efeito": "Aumenta temporariamente ataques mágicos"
+      }
+    ],
+    "Dano de Fogo": [
+      {
+        "nome": "Lágrima Rachada Flamejante",
+        "efeito": "Aumenta temporariamente ataques de fogo"
+      }
+    ],
+    "Dano Elétrico": [
+      {
+        "nome": "Lágrima Rachada Relampejante",
+        "efeito": "Aumenta temporariamente ataques de raio"
+      }
+    ],
+    "Dano Sagrado": [
+      {
+        "nome": "Lágrima Rachada Sagrada",
+        "efeito": "Aumenta temporariamente ataques sagrados"
+      }
+    ]
+  },
+  "Lágrimas Cristalinas : Utilidade": [
+    {
+      "nome": "Lágrima Rachada de Pedra Espinhosa",
+      "efeito": "Facilita a quebra da postura dos inimigos por um tempo"
+    },
+    {
+      "nome": "Lágrima Cristalina Ventosa",
+      "efeito": "Melhora a eficácia das esquivas (iframes) mas reduz defesas"
+    },
+    {
+      "nome": "Lágrima de Cristal Purificadora",
+      "efeito": "Alivia acúmulos de status negativos e cura males"
+    },
+    {
+      "nome": "Lágrima Oculta Mosqueada",
+      "efeito": "Aumenta temporariamente todas as resistências a status negativos"
+    },
+    {
+      "nome": "Lágrima Rachada Explosiva",
+      "efeito": "Causa uma explosão violenta ao redor do jogador após um breve atraso"
+    },
+    {
+      "nome": "Lágrima Rachada de Ruptura",
+      "efeito": "Gera uma detonação sacrificial que causa dano massivo"
+    },
+    {
+      "nome": "Lágrima Cristalina Alada",
+      "efeito": "Reduz temporariamente o peso total do equipamento para leve"
+    },
+    {
+      "nome": "Lágrima Rachada Espinhosa",
+      "efeito": "Aumenta o poder de ataques sucessivos por um período"
+    }
+  ],
+  "Lágrimas Cristalinas : Postura e Carregamento": [
+    {
+      "nome": "Lágrima Endurecida de Chumbo",
+      "efeito": "Aumenta massivamente o Equilíbrio (Poise) temporariamente"
+    },
+    {
+      "nome": "Lágrima Rachada de Pedra Espinhosa",
+      "efeito": "Aumenta o dano de quebra de postura de ataques carregados"
+    }
+  ],
+  "Lágrimas Cristalinas : Especiais": [
+    {
+      "nome": "Lágrima Purificadora",
+      "efeito": "Purifica a maldição ritual de sangue de Lorde Mohg"
+    },
+    {
+      "nome": "Lágrima Oculta Cerúlea",
+      "efeito": "Concede foco espiritual infinito por um curto período de tempo"
+    },
+    {
+      "nome": "Lágrima de Bolha Carmesim",
+      "efeito": "Converte temporariamente o dano recebido em HP quando a vida está baixa"
+    },
+    {
+      "nome": "Lágrima de Bolha Opalina",
+      "efeito": "Garante uma barreira protetora de uso único contra o próximo golpe forte"
+    }
+  ]
+}

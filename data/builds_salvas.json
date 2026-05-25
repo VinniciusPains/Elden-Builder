@@ -1,0 +1,108 @@
+[
+    {
+        "id": 1,
+        "titulo": "Sangramento - Vegassll",
+        "autor": "Maculado",
+        "descricao": "Atacar continuamente com a espada rios de sangue para que o sangramento ocorra o mais rápido possível durante a luta.",
+        "atributos": {
+            "nivel": 226,
+            "vigor": 40,
+            "mente": 15,
+            "tenacidade": 30,
+            "forca": 20,
+            "destreza": 80,
+            "inteligencia": 15,
+            "fe": 25,
+            "arcano": 80
+        },
+        "armamento": {
+            "mao_direita": [
+                {
+                    "arma": "Rios de Sangue",
+                    "cinza_de_guerra": "Empilhador de Cadáveres"
+                }
+            ],
+            "mao_esquerda": [
+                {
+                    "arma": "Selo da Comunhão Dracônica",
+                    "cinza_de_guerra": "Nenhuma"
+                }
+            ]
+        },
+        "armadura": {
+            "cabeca": "Capuz Festivo",
+            "peito": "Traje Festivo",
+            "maos": "Luvas Festivas",
+            "pernas": "Botas Festivas"
+        },
+        "talismas": [
+            "Insígnia da Espada Alada Apodrecida",
+            "Próteses de Millicent",
+            "Exultação do Lorde do Sangue",
+            "Fragmento de Alexandre"
+        ],
+        "elixir_magnifico": {
+            "lagrima_cristalina_1": "Lágrima de Pedra Espinhosa",
+            "lagrima_cristalina_2": "Lágrima de Espinhos"
+        },
+        "feiticos_e_encantamentos": [
+            {
+                "nome": "Voto Dourado",
+                "slots_ocupados": 1
+            },
+            {
+                "nome": "Chama, Conceda-me Força",
+                "slots_ocupados": 1
+            }
+        ],
+        "itens_consumiveis": []
+    },
+    {
+        "id": 2,
+        "titulo": "Maculado Sem Nome",
+        "autor": "Maculado",
+        "descricao": "",
+        "atributos": {
+            "nivel": 1,
+            "vigor": 10,
+            "mente": 10,
+            "tenacidade": 10,
+            "forca": 10,
+            "destreza": 10,
+            "inteligencia": 10,
+            "fe": 10,
+            "arcano": 10
+        },
+        "armamento": {
+            "mao_direita": [
+                {
+                    "arma": "Arco de Chifre",
+                    "cinza_de_guerra": "Nenhuma"
+                }
+            ],
+            "mao_esquerda": []
+        },
+        "armadura": {
+            "cabeca": "Cabeça de Imp (Língua)",
+            "peito": "Armadura de Blaidd",
+            "maos": "Braçadeiras de Azur",
+            "pernas": "Botas de Couro"
+        },
+        "talismas": [
+            "Grande Escudo do Brasão do Dragão +1"
+        ],
+        "elixir_magnifico": {
+            "lagrima_cristalina_1": "Lágrima Rachada de Pedra Espinhosa",
+            "lagrima_cristalina_2": "Lágrima de Cristal Purificadora"
+        },
+        "feiticos_e_encantamentos": [
+            {
+                "nome": "Fortificação Relampejante",
+                "slots_ocupados": 1
+            }
+        ],
+        "itens_consumiveis": [
+            "Pedra de Gravidade"
+        ]
+    }
+]
